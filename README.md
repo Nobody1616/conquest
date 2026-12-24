@@ -1,80 +1,104 @@
 # CONQUEST — Beyond the Battlefield
 
-**Historical military data analysis & geospatial visualization**
+**An exploratory study of historical military outcomes, political geography and data reliability.**
 
-An exploratory, reproducible study of how source coverage and data quality influence numerical comparisons of ancient and medieval commanders. The objective is not to identify the "greatest" commander, but to understand the limits of the recorded evidence and how military outcomes relate to longer-term political history.
+[Deutsch: Projekt einfach erklärt](docs/README-DE.md) · [Methodology](docs/methodology.md) · [Territorial case studies](docs/territorial-analysis.md) · [Dashboard data](results/dashboard-data.json)
 
-## Phase 1: Source linkage audit
+| Scope | Data quality | Spatial analysis |
+| :--- | :--- | :--- |
+| **10** commanders | **85/202** strict title/year links (42.1%) | **9** map snapshots |
+| **188** distinct source events | **12** additional review candidates at 0.80 (not verified) | **30** approximate area estimates |
 
-**Research question:** How much do historical outcome summaries change when the underlying recorded events are restricted to records that can be linked by normalized English title and year in a second public catalog?
+## 1. What was built
 
-| Metric | Preliminary result |
-| --- | ---: |
-| Selected commanders | 10 |
-| Commander–event assignments | 202 |
-| Distinct event URLs in the primary source | 188 |
-| Unambiguous title-and-year links | 85 (42.08%) |
-| No matching normalized English title | 114 |
-| Title match with missing year | 1 |
-| Title match with different year | 2 |
-| Primary aggregate counts reproduced | 10/10 |
+A reproducible Python data pipeline that compares recorded outcomes for ten ancient and medieval commanders, audits how well two public event catalogs agree, and analyzes historical political boundaries. The repository includes downloadable-source manifests, tests, case studies and a frontend-ready JSON export for an interactive research report.
 
-The exact-match subset changes the apparent outcome distribution. For Hannibal, the primary source records 17 victories in 27 assignments (62.96%); the linked subset contains 9 victories in 12 assignments (75.00%). This is a descriptive sensitivity check, not a claim about historical accuracy or a prediction of military performance.
+**Status:** analysis and data export complete for this prototype; interactive dashboard not yet deployed. Independent territory validation and manual candidate review remain open.
 
-The two catalogs derive from the Wikipedia/Wikidata ecosystem and are **not independent historical witnesses**. A failed automated match may represent a spelling difference, a missing English label, a chronology discrepancy, different catalog scope, or a missing record. The linked subset is selected, not random; the outcome figures refer to the sources, not a complete historical career. Multiple commanders can share an event, so assignments must not be counted as distinct battles.
+## 2. Why it was built
 
-## Phase 2: Historical political geography
+A win-rate table can look convincing while hiding incomplete records, different definitions and historical uncertainty. A field commander's recorded victories also do not necessarily imply lasting political success.
 
-The second analysis measures the mapped area of selected political entities across nine dated snapshots from [Historical basemaps](https://github.com/aourednik/historical-basemaps), pinned in [geo_sources.json](geo_sources.json). It connects the commander analysis to political continuity without attributing territorial changes to individuals.
+**Research questions**
+- How sensitive are recorded performance summaries to catalog coverage and matching rules?
+- How does the mapped political footprint of states change across historical snapshots?
+- What can these data support, and what can they not establish?
 
-| Finding | Result |
+## 3. How it fits together
+
+```mermaid
+flowchart TD
+    A[Historical Generals CSV] --> C[Python: clean and reconcile outcomes]
+    B[Wikidata event catalog] --> D[Python: exact linkage and candidate audit]
+    C --> D
+    E[Historical Basemaps GeoJSON] --> F[Python: calculate and audit map areas]
+    D --> G[Aggregate JSON results]
+    F --> G
+    G --> H[Dashboard data export]
+    G --> I[Case studies and methodology]
+    H -.-> J[Planned Lovable research dashboard]
+```
+
+**Stack:** Python 3.10+ · CSV · GeoJSON · JSON · standard-library unit tests · Git/GitHub · Lovable (planned presentation).
+
+| Source | Use |
 | --- | --- |
-| Selected political label/year pairs | 30 |
-| Approximate boundaries | 30/30 |
-| Identical successor-state geometries across 1279 and 1300 | 3 of 4 |
-| Alexander's empire, 323 BCE snapshot | ~4.98 million km² mapped area |
-| Source chronology flag | 1200 Mongol Empire label excluded |
+| [Historical Generals](https://github.com/connor122721/historic-generals-wikiscraping) | Commander-event outcomes and published aggregate counts |
+| [Every Battle in History](https://github.com/Tristan-Hotham/every-battle) | Second catalog for normalized label/year linkage; correlated with Wikipedia |
+| [Historical basemaps](https://github.com/aourednik/historical-basemaps) | Approximate historical political boundaries |
+| [Historical references](docs/territorial-analysis.md) | Oxford, Metropolitan Museum of Art, Cambridge and Columbia University context |
 
-Rome and Carthage show very different geographic changes across the selected centuries, while Alexander's political successors are represented as separate entities. Repeated Mongol successor geometries show why apparent territorial stability can reflect the resolution of the underlying dataset. All areas are approximate gross mapped areas rounded to 1,000 km², not established historical land measurements.
+Source versions, Git blob hashes, attribution and licenses: [CSV sources](sources.json) · [map sources](geo_sources.json).
 
-Explore the [territorial analysis and case studies](docs/territorial-analysis.md), the [computed geographic results](results/territories.json) and the [reproducible code](territory_analysis.py).
-
-## Data and provenance
-
-Three CSV inputs from two projects, pinned to verified Git commit and blob hashes in [sources.json](sources.json). [Historical Generals](https://github.com/connor122721/historic-generals-wikiscraping) supplies both detailed source records and an existing commander overview. [Every Battle in History](https://github.com/Tristan-Hotham/every-battle) supplies a Wikidata catalog for title/year linkage only, not independent outcome labels. Its original report is available at [Zenodo](https://doi.org/10.5281/zenodo.23857870).
-
-- Historical Generals data: Wikipedia contributors, CC BY-SA 4.0; prepared by connor122721. The published aggregates derived from that data retain CC BY-SA 4.0.
-- Every Battle in History: Wikidata contributors (CC0), compiled by Tristan Hotham; catalog CC BY 4.0. Credit and source links are retained.
-- The input files are downloaded on demand rather than republished. Only aggregate outputs are committed.
-- Historical basemaps (repository GPL-3.0, aourednik and contributors): source of nine historical snapshots; original geometry not republished. [Geospatial source manifest](geo_sources.json).
-- [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria), CC BY 4.0, is planned as a second historical border source; retrieval of the large archive failed, so independent geometric validation is pending.
-- Published comparison: [Ethan Arsht (2017)](https://medium.com/data-science/napoleon-was-the-best-general-ever-and-the-math-proves-it-86efed303eeb). That earlier analysis also acknowledged gaps in coverage, especially around the Mongol figures.
-
-## Reproduce
-
-Python 3.10+; standard library only. From the repository root:
+### Reproduce the analysis
 
 ```bash
+git clone https://github.com/Nobody1616/conquest.git
+cd conquest
 python analysis.py --download
+python candidate_audit.py
 python territory_analysis.py --download
+python export_dashboard_data.py
 python -m unittest discover -s tests -v
 ```
 
-Downloads are verified against the pinned Git blob hashes. The analysis writes [results/summary.json](results/summary.json). The pipeline calculates outcome counts from the detailed records, reconciles them with the published overview, and computes exact-title/year linkage and subset sensitivity. A negative BCE year in the primary table is converted to astronomical notation to compare with the Wikidata catalog. Candidate labels are normalized for punctuation, accents and capitalization; matching uses both source title and Wikipedia URL title. Multiple same-year candidates are marked ambiguous.
+No paid API or third-party Python package is required. The scripts check pinned source file hashes before reading raw data. Source files are downloaded on demand rather than copied into this repository.
 
-The initial results were calculated from the full source CSVs via GitHub, then checked using the Python implementation with a local projection of the real selected records and all relevant catalog candidates. For the geospatial analysis, two independent implementations agreed for all 30 selected label-year pairs; 10 total automated tests pass. Full network-based CLI reproduction remains to be run in an environment with access to the pinned raw GitHub URLs.
+## 4. What broke and how it was addressed
 
-## Roadmap
+| Issue encountered | Response |
+| --- | --- |
+| The two source catalogs handle years before the common era differently | Convert the primary source's negative BCE years to the catalog's astronomical year convention. |
+| Many source labels do not match exactly | Keep strict results separate; generate possible same-year review candidates and test three similarity thresholds. No unverified match is promoted. |
+| A large Cliopatria archive could not be retrieved through the available GitHub connector | Use pinned Historical basemaps snapshots for the prototype; independent Cliopatria validation is still pending. |
+| Three Mongol successor-state geometries are identical across two map snapshots | Detect repeated geometry by hashing coordinates, rather than describing the repeated records as proof of historical stability. |
+| Sources can share events or overlapping boundaries | Count commander–event assignments separately from unique source events; report gross mapped areas, not unvalidated territory unions. |
 
-- [x] Pin and inspect source files.
-- [x] Recompute source outcomes and establish an exact-match baseline.
-- [x] Export aggregate results and add linkage tests.
-- [ ] Review unresolved matches under documented criteria and estimate false-link risk on a small manually checked sample.
-- [x] Analyze historical map snapshots from Historical basemaps and document uncertainty.
-- [ ] Validate against Cliopatria and review possible polygon overlap.
-- [x] Add three preliminary historical case studies on the distinction between recorded results and political continuity.
-- [ ] Build a static interactive research report using the verified results.
+## 5. The result
 
-**Scope:** educational historical data analysis. Source uncertainty and limitations are central; no claims of a complete historical record or actionable military predictions.
+| Finding | Evidence |
+| --- | --- |
+| Primary source aggregation | All 10 commander summaries reproduced from detailed source records |
+| Strict source linkage | 85 of 202 assignments; 83 of 188 distinct events |
+| Candidate sensitivity | Among 105 unresolved distinct events: 22 candidates at 0.70, 12 at 0.80, 6 at 0.90; 0 additional confirmed links |
+| Outcome sensitivity | Hannibal: 17/27 wins (62.96%) in the primary source vs 9/12 (75.00%) within the linked subset |
+| Political geography | 30 selected label/snapshot pairs; all have approximate boundaries |
+| Geometry reuse | 3 of 4 Mongol successor-state geometries exactly identical across 1279/1300 source snapshots |
+| Software checks | 16 automated tests passed locally |
 
-AI assistance was used for data-processing code and project setup. Results should be reviewed and understood before presenting the project.
+These findings describe the input data and matching process—not a complete historical record, causal relationship, verified ranking of military ability, or proof that unmatched events did not occur.
+
+### Explore the work
+
+- [Full methodology and limitations](docs/methodology.md)
+- [Territorial case studies: Rome, Carthage, Alexander, Mongol successor states](docs/territorial-analysis.md)
+- [Source linkage results](results/summary.json) · [candidate audit](results/candidate-audit.json) · [territory results](results/territories.json)
+- [Lovable dashboard build brief](docs/lovable-prompt.md) · [single dashboard JSON export](results/dashboard-data.json)
+
+### Next steps
+
+1. Independently review possible catalog links and validate territory estimates against Cliopatria.
+2. Build and verify the static interactive dashboard using the aggregate export.
+3. Publish the live demo and update this README with screenshots.
+
+**Transparency:** AI assistance was used for the code, analysis and documentation. Full source CSVs and map snapshots were read through GitHub; local Python checks used relevant source projections, and full network-based reproduction with the pinned raw URLs remains to be tested. The collected test results are local, not a claim of CI status.
