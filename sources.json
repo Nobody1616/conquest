@@ -43,5 +43,13 @@
     "commit": "04b4e06bb4cce4f4834a057efbd23d4453619256",
     "license": "CC BY 4.0",
     "status": "Not yet integrated"
+  },
+  "geospatial_analysis": {
+    "source": "Historical basemaps",
+    "repository": "https://github.com/aourednik/historical-basemaps",
+    "manifest": "geo_sources.json",
+    "result": "results/territories.json",
+    "status": "Integrated: 9 snapshots, 30 selected label-year pairs",
+    "note": "Original geometries not republished; Cliopatria independent comparison remains pending."
   }
 }
