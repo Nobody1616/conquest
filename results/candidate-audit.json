@@ -1,0 +1,142 @@
+{
+  "analysis": "conquest-candidate-audit-v0.1",
+  "distinct_source_events": 188,
+  "commander_event_assignments": 202,
+  "exact_title_year_events": 83,
+  "exact_title_year_assignments": 85,
+  "unresolved_events": 105,
+  "unresolved_assignments": 117,
+  "threshold_sweep": [
+    {
+      "minimum_similarity": 0.7,
+      "minimum_margin": 0.1,
+      "distinct_events": {
+        "review_candidate": 22,
+        "ambiguous_candidates": 0,
+        "no_candidate": 83,
+        "missing_source_year": 0
+      },
+      "commander_event_assignments": {
+        "review_candidate": 24,
+        "ambiguous_candidates": 0,
+        "no_candidate": 93,
+        "missing_source_year": 0
+      }
+    },
+    {
+      "minimum_similarity": 0.8,
+      "minimum_margin": 0.1,
+      "distinct_events": {
+        "review_candidate": 12,
+        "ambiguous_candidates": 0,
+        "no_candidate": 93,
+        "missing_source_year": 0
+      },
+      "commander_event_assignments": {
+        "review_candidate": 13,
+        "ambiguous_candidates": 0,
+        "no_candidate": 104,
+        "missing_source_year": 0
+      }
+    },
+    {
+      "minimum_similarity": 0.9,
+      "minimum_margin": 0.1,
+      "distinct_events": {
+        "review_candidate": 6,
+        "ambiguous_candidates": 0,
+        "no_candidate": 99,
+        "missing_source_year": 0
+      },
+      "commander_event_assignments": {
+        "review_candidate": 7,
+        "ambiguous_candidates": 0,
+        "no_candidate": 110,
+        "missing_source_year": 0
+      }
+    }
+  ],
+  "default_threshold": 0.8,
+  "default_per_commander": [
+    {
+      "name": "Alexander the Great",
+      "review_candidate": 0,
+      "ambiguous_candidates": 0,
+      "no_candidate": 12,
+      "missing_source_year": 0
+    },
+    {
+      "name": "Hannibal",
+      "review_candidate": 1,
+      "ambiguous_candidates": 0,
+      "no_candidate": 14,
+      "missing_source_year": 0
+    },
+    {
+      "name": "Scipio Africanus",
+      "review_candidate": 0,
+      "ambiguous_candidates": 0,
+      "no_candidate": 4,
+      "missing_source_year": 0
+    },
+    {
+      "name": "Julius Caesar",
+      "review_candidate": 1,
+      "ambiguous_candidates": 0,
+      "no_candidate": 11,
+      "missing_source_year": 0
+    },
+    {
+      "name": "Pompey",
+      "review_candidate": 1,
+      "ambiguous_candidates": 0,
+      "no_candidate": 11,
+      "missing_source_year": 0
+    },
+    {
+      "name": "Aurelian",
+      "review_candidate": 1,
+      "ambiguous_candidates": 0,
+      "no_candidate": 3,
+      "missing_source_year": 0
+    },
+    {
+      "name": "Belisarius",
+      "review_candidate": 0,
+      "ambiguous_candidates": 0,
+      "no_candidate": 11,
+      "missing_source_year": 0
+    },
+    {
+      "name": "Khalid ibn al-Walid",
+      "review_candidate": 6,
+      "ambiguous_candidates": 0,
+      "no_candidate": 9,
+      "missing_source_year": 0
+    },
+    {
+      "name": "Genghis Khan",
+      "review_candidate": 2,
+      "ambiguous_candidates": 0,
+      "no_candidate": 11,
+      "missing_source_year": 0
+    },
+    {
+      "name": "Subutai",
+      "review_candidate": 1,
+      "ambiguous_candidates": 0,
+      "no_candidate": 18,
+      "missing_source_year": 0
+    }
+  ],
+  "confirmed_additional_links": 0,
+  "notes": [
+    "Only candidate labels from the same converted source year are considered.",
+    "The score is the maximum of token-set Jaccard similarity and symmetric character similarity after generic terms are removed.",
+    "A clear review candidate passes the threshold and leads the second candidate by at least 0.10.",
+    "Similarity is not a probability of a true match. None of the new candidates is independently verified.",
+    "The thresholds are exploratory; there is no labeled ground-truth set and no measured precision or recall.",
+    "Unresolved candidates must not be incorporated into the confirmed linkage rate or the outcome calculations.",
+    "English-language labels and year availability may bias the result. Shared catalog origins are not independent historical verification."
+  ]
+}
