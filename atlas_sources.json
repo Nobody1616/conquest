@@ -1,0 +1,566 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "name": "Historical basemaps",
+    "author": "aourednik and contributors",
+    "repository": "https://github.com/aourednik/historical-basemaps",
+    "commit": "2bc211ee968eef5706857a171e68c199ae47c80f",
+    "repository_license": "GPL-3.0",
+    "notes": "Source incorporates multiple historical map sources; original geometry is not redistributed. Source data are approximate and not a census of political territory. See source README."
+  },
+  "frames": [
+    {
+      "year": -400,
+      "label": "400 BCE",
+      "file": "world_bc400.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc400.geojson",
+      "git_blob_sha": "7605f63fab39dd0f8c1f8e2c8a93886ff34a9fd9",
+      "highlight_labels": [
+        "Roman Republic",
+        "Carthaginian Empire",
+        "Achaemenid Empire"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": -323,
+      "label": "323 BCE",
+      "file": "world_bc323.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc323.geojson",
+      "git_blob_sha": "2f0474308fb3ce3a0f6cef89653c941876bdb43d",
+      "highlight_labels": [
+        "Rome",
+        "Carthaginian Empire",
+        "Empire of Alexander"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": -300,
+      "label": "300 BCE",
+      "file": "world_bc300.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc300.geojson",
+      "git_blob_sha": "a6a93c3fc5bbca208c9e80c26e0dbfd562ee91be",
+      "highlight_labels": [
+        "Roman Republic",
+        "Carthaginian Empire",
+        "Kingdom of Antigonus",
+        "Kingdom of Lysimachus",
+        "Ptolemaic Kingdom",
+        "Seleucid Kingdom"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": -200,
+      "label": "200 BCE",
+      "file": "world_bc200.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc200.geojson",
+      "git_blob_sha": "c0b624c4df0b74fac50c1736e65f8c41666846df",
+      "highlight_labels": [
+        "Rome",
+        "Carthage",
+        "Macedon and Hellenic League",
+        "Ptolemaic Kingdom",
+        "Seleucid Kingdom"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": -100,
+      "label": "100 BCE",
+      "file": "world_bc100.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc100.geojson",
+      "git_blob_sha": "74cc5b5c4a1412b3ceb5179b8c3875ed2035e5e7",
+      "highlight_labels": [
+        "Roman Republic",
+        "Ptolemaic Kingdom",
+        "Seleucid Kingdom"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": -1,
+      "label": "1 BCE",
+      "file": "world_bc1.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc1.geojson",
+      "git_blob_sha": "fb014dbd41d0a86f73de57efdbbe9952341653d4",
+      "highlight_labels": [
+        "Roman Empire"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": 200,
+      "label": "200 CE",
+      "file": "world_200.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_200.geojson",
+      "git_blob_sha": "8a2fe3fee3524d776c4ea235215f9449264ee540",
+      "highlight_labels": [
+        "Roman Empire"
+      ],
+      "area_analysis_available": false,
+      "approximate": true
+    },
+    {
+      "year": 300,
+      "label": "300 CE",
+      "file": "world_300.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_300.geojson",
+      "git_blob_sha": "3095be508179342384e1cec2c79d0b8168ad4aa0",
+      "highlight_labels": [
+        "Rome (Constantinus)",
+        "Rome (Diocletianus)",
+        "Rome (Galerius)",
+        "Rome (Maximian)"
+      ],
+      "area_analysis_available": false,
+      "approximate": true
+    },
+    {
+      "year": 500,
+      "label": "500 CE",
+      "file": "world_500.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_500.geojson",
+      "git_blob_sha": "9583a0c3fbbb5454664f5a05814b5d7866fc8282",
+      "highlight_labels": [
+        "Eastern Roman Empire",
+        "Sasanian Empire",
+        "Ostrogoths",
+        "Vandals"
+      ],
+      "area_analysis_available": false,
+      "approximate": true
+    },
+    {
+      "year": 600,
+      "label": "600 CE",
+      "file": "world_600.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_600.geojson",
+      "git_blob_sha": "a677b61865c3888b6c136eb2c96f5a3fe0738695",
+      "highlight_labels": [
+        "Eastern Roman Empire",
+        "Sasanian Empire",
+        "Ostrogoths"
+      ],
+      "area_analysis_available": false,
+      "approximate": true
+    },
+    {
+      "year": 700,
+      "label": "700 CE",
+      "file": "world_700.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_700.geojson",
+      "git_blob_sha": "7a061dc13aa9ea6dc2f0a47fe225c624b2b42029",
+      "highlight_labels": [
+        "Eastern Roman Empire",
+        "Umayyad Caliphate",
+        "Sasanian Empire"
+      ],
+      "area_analysis_available": false,
+      "approximate": true
+    },
+    {
+      "year": 1279,
+      "label": "1279 CE",
+      "file": "world_1279.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_1279.geojson",
+      "git_blob_sha": "a2d1bcc0ca4c487adf1cfdf34bfb5ccac10509a4",
+      "highlight_labels": [
+        "Great Khanate",
+        "Chagatai Khanate",
+        "Ilkhanate",
+        "Khanate of the Golden Horde"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": 1300,
+      "label": "1300 CE",
+      "file": "world_1300.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_1300.geojson",
+      "git_blob_sha": "a6cce36670aa365898624546a1a9879ec9aa51fd",
+      "highlight_labels": [
+        "Great Khanate",
+        "Chagatai Khanate",
+        "Ilkhanate",
+        "Khanate of the Golden Horde"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    }
+  ],
+  "eras": [
+    {
+      "id": "macedon",
+      "label": "Macedonia & successors",
+      "commanders": [
+        "Alexander the Great"
+      ],
+      "frames": [
+        -400,
+        -323,
+        -300
+      ],
+      "default_year": -323,
+      "view": {
+        "center": [
+          30,
+          36
+        ],
+        "zoom": 3
+      },
+      "context": "Macedonian and Hellenistic political geography; event layer covers selected commander records, not the exact map year."
+    },
+    {
+      "id": "punic",
+      "label": "Rome & Carthage",
+      "commanders": [
+        "Hannibal",
+        "Scipio Africanus"
+      ],
+      "frames": [
+        -300,
+        -200
+      ],
+      "default_year": -200,
+      "view": {
+        "center": [
+          9,
+          38
+        ],
+        "zoom": 4
+      },
+      "context": "Republican Rome and Carthage at two discrete historical states."
+    },
+    {
+      "id": "republic",
+      "label": "Late Roman Republic",
+      "commanders": [
+        "Julius Caesar",
+        "Pompey"
+      ],
+      "frames": [
+        -100,
+        -1
+      ],
+      "default_year": -100,
+      "view": {
+        "center": [
+          14,
+          42
+        ],
+        "zoom": 4
+      },
+      "context": "Late Republican and early imperial territorial context, not personal territorial attribution."
+    },
+    {
+      "id": "imperial",
+      "label": "Roman Empire",
+      "commanders": [
+        "Aurelian"
+      ],
+      "frames": [
+        200,
+        300
+      ],
+      "default_year": 200,
+      "view": {
+        "center": [
+          20,
+          38
+        ],
+        "zoom": 3
+      },
+      "context": "Imperial Roman geography across two source snapshots."
+    },
+    {
+      "id": "eastern_rome",
+      "label": "Eastern Roman Empire",
+      "commanders": [
+        "Belisarius"
+      ],
+      "frames": [
+        500,
+        600
+      ],
+      "default_year": 600,
+      "view": {
+        "center": [
+          22,
+          37
+        ],
+        "zoom": 3
+      },
+      "context": "Eastern Roman and neighboring political geography."
+    },
+    {
+      "id": "caliphates",
+      "label": "Early caliphates",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "frames": [
+        600,
+        700
+      ],
+      "default_year": 700,
+      "view": {
+        "center": [
+          41,
+          30
+        ],
+        "zoom": 3
+      },
+      "context": "Late antiquity and early caliphate context; selected map years bracket broader political changes."
+    },
+    {
+      "id": "mongol",
+      "label": "Mongol successor states",
+      "commanders": [
+        "Genghis Khan",
+        "Subutai"
+      ],
+      "frames": [
+        1279,
+        1300
+      ],
+      "default_year": 1279,
+      "view": {
+        "center": [
+          75,
+          42
+        ],
+        "zoom": 2.5
+      },
+      "context": "Later Mongol successor-state geography, not a reconstruction of individual commanders' lifetimes. The 1200 source frame is excluded due to its chronology flag."
+    }
+  ],
+  "regions": [
+    {
+      "id": "iberia",
+      "label": "Iberian Peninsula",
+      "display_anchor_lon_lat": [
+        -4,
+        40
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "western_europe",
+      "label": "Western Europe",
+      "display_anchor_lon_lat": [
+        3,
+        47
+      ],
+      "countries": [
+        "France",
+        "Belgium"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "italy",
+      "label": "Italian Peninsula",
+      "display_anchor_lon_lat": [
+        12,
+        42
+      ],
+      "countries": [
+        "Italy"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "balkans",
+      "label": "Balkans and Aegean",
+      "display_anchor_lon_lat": [
+        21,
+        40
+      ],
+      "countries": [
+        "Greece",
+        "Albania",
+        "Serbia"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "anatolia_caucasus",
+      "label": "Anatolia and Caucasus",
+      "display_anchor_lon_lat": [
+        37,
+        40
+      ],
+      "countries": [
+        "Turkey",
+        "Georgia"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "north_africa",
+      "label": "Central North Africa",
+      "display_anchor_lon_lat": [
+        10,
+        33
+      ],
+      "countries": [
+        "Tunisia"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "egypt",
+      "label": "Eastern North Africa",
+      "display_anchor_lon_lat": [
+        30,
+        28
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "levant",
+      "label": "Eastern Mediterranean",
+      "display_anchor_lon_lat": [
+        36,
+        33
+      ],
+      "countries": [
+        "Syria",
+        "Israel",
+        "Jordan"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "west_asia",
+      "label": "Mesopotamia and Iranian Plateau",
+      "display_anchor_lon_lat": [
+        48,
+        32
+      ],
+      "countries": [
+        "Iraq",
+        "Iran",
+        "Kuwait"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "arabia",
+      "label": "Arabian Peninsula",
+      "display_anchor_lon_lat": [
+        45,
+        22
+      ],
+      "countries": [
+        "Saudi Arabia",
+        "Yemen"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "central_asia",
+      "label": "Central Asia",
+      "display_anchor_lon_lat": [
+        65,
+        43
+      ],
+      "countries": [
+        "Kazakhstan",
+        "Tajikistan"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "south_asia",
+      "label": "South Asia",
+      "display_anchor_lon_lat": [
+        70,
+        30
+      ],
+      "countries": [
+        "Pakistan"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "inner_asia",
+      "label": "Inner Asia",
+      "display_anchor_lon_lat": [
+        103,
+        47
+      ],
+      "countries": [
+        "Mongolia"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "east_europe",
+      "label": "Eastern European region",
+      "display_anchor_lon_lat": [
+        33,
+        49
+      ],
+      "countries": [
+        "Russia",
+        "Ukraine"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    },
+    {
+      "id": "central_europe",
+      "label": "Central Europe",
+      "display_anchor_lon_lat": [
+        19,
+        49
+      ],
+      "countries": [
+        "Poland",
+        "Hungary"
+      ],
+      "precision": "illustrative regional anchor, not an event location"
+    }
+  ],
+  "highlight_titles": [
+    "Battle of Issus",
+    "Battle of Gaugamela",
+    "Battle of the Hydaspes",
+    "Battle of Cannae",
+    "Battle of Zama",
+    "Battle of Alesia",
+    "Battle of Pharsalus",
+    "Battle of Emesa",
+    "Battle of Dara",
+    "Battle of Ad Decimum",
+    "Battle of Uhud",
+    "Battle of Fahl",
+    "Battle of Dalan Baljut",
+    "Battle of Chakirmaut",
+    "Battle of Legnica",
+    "Battle of Mohi"
+  ],
+  "highlight_policy": "Editorial examples chosen for coverage of the selected commander groups; not a ranking or quantitative measure of importance.",
+  "notes": [
+    "State-map snapshots are not exact reconstructions of events.",
+    "The event layer groups source-linked events by commander/era and broad modern-country regions, independent of the selected map year.",
+    "Map anchor coordinates are illustrative regional centers, never battle coordinates.",
+    "Additional display-only frames were retrieved from the same pinned Historical basemaps repository; area calculations remain limited to results/territories.json.",
+    "Original map geometries are not redistributed; viewers retrieve the attributed pinned source file for the selected frame. Source is a historical work in progress, not independently validated."
+  ]
+}
