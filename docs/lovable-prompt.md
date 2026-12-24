@@ -1,5 +1,7 @@
 # Lovable build brief — CONQUEST: Beyond the Battlefield
 
+> **Latest version:** For the current atlas-first layout and real interactive historical borders, use the [Lovable redesign brief](lovable-redesign.md) with [atlas-map.json](../results/atlas-map.json). That revision replaces this original no-map layout guidance.
+
 **Copy the instructions below into a new Lovable project.** Add the [dashboard-data.json](../results/dashboard-data.json) file from this repository as the sole numerical input (download it via GitHub's Raw button if Lovable cannot open the public raw URL). Keep the analysis repository intact until the generated website has been checked.
 
 ---
