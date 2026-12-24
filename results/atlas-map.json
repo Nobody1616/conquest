@@ -1,0 +1,1833 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "name": "Historical basemaps",
+    "author": "aourednik and contributors",
+    "repository": "https://github.com/aourednik/historical-basemaps",
+    "commit": "2bc211ee968eef5706857a171e68c199ae47c80f",
+    "repository_license": "GPL-3.0",
+    "notes": "Source incorporates multiple historical map sources; original geometry is not redistributed. Source data are approximate and not a census of political territory. See source README."
+  },
+  "frames": [
+    {
+      "year": -400,
+      "label": "400 BCE",
+      "file": "world_bc400.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc400.geojson",
+      "git_blob_sha": "7605f63fab39dd0f8c1f8e2c8a93886ff34a9fd9",
+      "highlight_labels": [
+        "Roman Republic",
+        "Carthaginian Empire",
+        "Achaemenid Empire"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": -323,
+      "label": "323 BCE",
+      "file": "world_bc323.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc323.geojson",
+      "git_blob_sha": "2f0474308fb3ce3a0f6cef89653c941876bdb43d",
+      "highlight_labels": [
+        "Rome",
+        "Carthaginian Empire",
+        "Empire of Alexander"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": -300,
+      "label": "300 BCE",
+      "file": "world_bc300.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc300.geojson",
+      "git_blob_sha": "a6a93c3fc5bbca208c9e80c26e0dbfd562ee91be",
+      "highlight_labels": [
+        "Roman Republic",
+        "Carthaginian Empire",
+        "Kingdom of Antigonus",
+        "Kingdom of Lysimachus",
+        "Ptolemaic Kingdom",
+        "Seleucid Kingdom"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": -200,
+      "label": "200 BCE",
+      "file": "world_bc200.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc200.geojson",
+      "git_blob_sha": "c0b624c4df0b74fac50c1736e65f8c41666846df",
+      "highlight_labels": [
+        "Rome",
+        "Carthage",
+        "Macedon and Hellenic League",
+        "Ptolemaic Kingdom",
+        "Seleucid Kingdom"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": -100,
+      "label": "100 BCE",
+      "file": "world_bc100.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc100.geojson",
+      "git_blob_sha": "74cc5b5c4a1412b3ceb5179b8c3875ed2035e5e7",
+      "highlight_labels": [
+        "Roman Republic",
+        "Ptolemaic Kingdom",
+        "Seleucid Kingdom"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": -1,
+      "label": "1 BCE",
+      "file": "world_bc1.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc1.geojson",
+      "git_blob_sha": "fb014dbd41d0a86f73de57efdbbe9952341653d4",
+      "highlight_labels": [
+        "Roman Empire"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": 200,
+      "label": "200 CE",
+      "file": "world_200.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_200.geojson",
+      "git_blob_sha": "8a2fe3fee3524d776c4ea235215f9449264ee540",
+      "highlight_labels": [
+        "Roman Empire"
+      ],
+      "area_analysis_available": false,
+      "approximate": true
+    },
+    {
+      "year": 300,
+      "label": "300 CE",
+      "file": "world_300.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_300.geojson",
+      "git_blob_sha": "3095be508179342384e1cec2c79d0b8168ad4aa0",
+      "highlight_labels": [
+        "Rome (Constantinus)",
+        "Rome (Diocletianus)",
+        "Rome (Galerius)",
+        "Rome (Maximian)"
+      ],
+      "area_analysis_available": false,
+      "approximate": true
+    },
+    {
+      "year": 500,
+      "label": "500 CE",
+      "file": "world_500.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_500.geojson",
+      "git_blob_sha": "9583a0c3fbbb5454664f5a05814b5d7866fc8282",
+      "highlight_labels": [
+        "Eastern Roman Empire",
+        "Sasanian Empire",
+        "Ostrogoths",
+        "Vandals"
+      ],
+      "area_analysis_available": false,
+      "approximate": true
+    },
+    {
+      "year": 600,
+      "label": "600 CE",
+      "file": "world_600.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_600.geojson",
+      "git_blob_sha": "a677b61865c3888b6c136eb2c96f5a3fe0738695",
+      "highlight_labels": [
+        "Eastern Roman Empire",
+        "Sasanian Empire",
+        "Ostrogoths"
+      ],
+      "area_analysis_available": false,
+      "approximate": true
+    },
+    {
+      "year": 700,
+      "label": "700 CE",
+      "file": "world_700.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_700.geojson",
+      "git_blob_sha": "7a061dc13aa9ea6dc2f0a47fe225c624b2b42029",
+      "highlight_labels": [
+        "Eastern Roman Empire",
+        "Umayyad Caliphate",
+        "Sasanian Empire"
+      ],
+      "area_analysis_available": false,
+      "approximate": true
+    },
+    {
+      "year": 1279,
+      "label": "1279 CE",
+      "file": "world_1279.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_1279.geojson",
+      "git_blob_sha": "a2d1bcc0ca4c487adf1cfdf34bfb5ccac10509a4",
+      "highlight_labels": [
+        "Great Khanate",
+        "Chagatai Khanate",
+        "Ilkhanate",
+        "Khanate of the Golden Horde"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    },
+    {
+      "year": 1300,
+      "label": "1300 CE",
+      "file": "world_1300.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_1300.geojson",
+      "git_blob_sha": "a6cce36670aa365898624546a1a9879ec9aa51fd",
+      "highlight_labels": [
+        "Great Khanate",
+        "Chagatai Khanate",
+        "Ilkhanate",
+        "Khanate of the Golden Horde"
+      ],
+      "area_analysis_available": true,
+      "approximate": true
+    }
+  ],
+  "eras": [
+    {
+      "id": "macedon",
+      "label": "Macedonia & successors",
+      "commanders": [
+        "Alexander the Great"
+      ],
+      "frames": [
+        -400,
+        -323,
+        -300
+      ],
+      "default_year": -323,
+      "view": {
+        "center": [
+          30,
+          36
+        ],
+        "zoom": 3
+      },
+      "context": "Macedonian and Hellenistic political geography; event layer covers selected commander records, not the exact map year."
+    },
+    {
+      "id": "punic",
+      "label": "Rome & Carthage",
+      "commanders": [
+        "Hannibal",
+        "Scipio Africanus"
+      ],
+      "frames": [
+        -300,
+        -200
+      ],
+      "default_year": -200,
+      "view": {
+        "center": [
+          9,
+          38
+        ],
+        "zoom": 4
+      },
+      "context": "Republican Rome and Carthage at two discrete historical states."
+    },
+    {
+      "id": "republic",
+      "label": "Late Roman Republic",
+      "commanders": [
+        "Julius Caesar",
+        "Pompey"
+      ],
+      "frames": [
+        -100,
+        -1
+      ],
+      "default_year": -100,
+      "view": {
+        "center": [
+          14,
+          42
+        ],
+        "zoom": 4
+      },
+      "context": "Late Republican and early imperial territorial context, not personal territorial attribution."
+    },
+    {
+      "id": "imperial",
+      "label": "Roman Empire",
+      "commanders": [
+        "Aurelian"
+      ],
+      "frames": [
+        200,
+        300
+      ],
+      "default_year": 200,
+      "view": {
+        "center": [
+          20,
+          38
+        ],
+        "zoom": 3
+      },
+      "context": "Imperial Roman geography across two source snapshots."
+    },
+    {
+      "id": "eastern_rome",
+      "label": "Eastern Roman Empire",
+      "commanders": [
+        "Belisarius"
+      ],
+      "frames": [
+        500,
+        600
+      ],
+      "default_year": 600,
+      "view": {
+        "center": [
+          22,
+          37
+        ],
+        "zoom": 3
+      },
+      "context": "Eastern Roman and neighboring political geography."
+    },
+    {
+      "id": "caliphates",
+      "label": "Early caliphates",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "frames": [
+        600,
+        700
+      ],
+      "default_year": 700,
+      "view": {
+        "center": [
+          41,
+          30
+        ],
+        "zoom": 3
+      },
+      "context": "Late antiquity and early caliphate context; selected map years bracket broader political changes."
+    },
+    {
+      "id": "mongol",
+      "label": "Mongol successor states",
+      "commanders": [
+        "Genghis Khan",
+        "Subutai"
+      ],
+      "frames": [
+        1279,
+        1300
+      ],
+      "default_year": 1279,
+      "view": {
+        "center": [
+          75,
+          42
+        ],
+        "zoom": 2.5
+      },
+      "context": "Later Mongol successor-state geography, not a reconstruction of individual commanders' lifetimes. The 1200 source frame is excluded due to its chronology flag."
+    }
+  ],
+  "regions": [
+    {
+      "id": "iberia",
+      "label": "Iberian Peninsula",
+      "display_anchor_lon_lat": [
+        -4,
+        40
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 6
+    },
+    {
+      "id": "western_europe",
+      "label": "Western Europe",
+      "display_anchor_lon_lat": [
+        3,
+        47
+      ],
+      "countries": [
+        "France",
+        "Belgium"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 7
+    },
+    {
+      "id": "italy",
+      "label": "Italian Peninsula",
+      "display_anchor_lon_lat": [
+        12,
+        42
+      ],
+      "countries": [
+        "Italy"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 12
+    },
+    {
+      "id": "balkans",
+      "label": "Balkans and Aegean",
+      "display_anchor_lon_lat": [
+        21,
+        40
+      ],
+      "countries": [
+        "Greece",
+        "Albania",
+        "Serbia"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 5
+    },
+    {
+      "id": "anatolia_caucasus",
+      "label": "Anatolia and Caucasus",
+      "display_anchor_lon_lat": [
+        37,
+        40
+      ],
+      "countries": [
+        "Turkey",
+        "Georgia"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 10
+    },
+    {
+      "id": "north_africa",
+      "label": "Central North Africa",
+      "display_anchor_lon_lat": [
+        10,
+        33
+      ],
+      "countries": [
+        "Tunisia"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 5
+    },
+    {
+      "id": "egypt",
+      "label": "Eastern North Africa",
+      "display_anchor_lon_lat": [
+        30,
+        28
+      ],
+      "countries": [
+        "Egypt"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 1
+    },
+    {
+      "id": "levant",
+      "label": "Eastern Mediterranean",
+      "display_anchor_lon_lat": [
+        36,
+        33
+      ],
+      "countries": [
+        "Syria",
+        "Israel",
+        "Jordan"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 9
+    },
+    {
+      "id": "west_asia",
+      "label": "Mesopotamia and Iranian Plateau",
+      "display_anchor_lon_lat": [
+        48,
+        32
+      ],
+      "countries": [
+        "Iraq",
+        "Iran",
+        "Kuwait"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 10
+    },
+    {
+      "id": "arabia",
+      "label": "Arabian Peninsula",
+      "display_anchor_lon_lat": [
+        45,
+        22
+      ],
+      "countries": [
+        "Saudi Arabia",
+        "Yemen"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 3
+    },
+    {
+      "id": "central_asia",
+      "label": "Central Asia",
+      "display_anchor_lon_lat": [
+        65,
+        43
+      ],
+      "countries": [
+        "Kazakhstan",
+        "Tajikistan"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 2
+    },
+    {
+      "id": "south_asia",
+      "label": "South Asia",
+      "display_anchor_lon_lat": [
+        70,
+        30
+      ],
+      "countries": [
+        "Pakistan"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 1
+    },
+    {
+      "id": "inner_asia",
+      "label": "Inner Asia",
+      "display_anchor_lon_lat": [
+        103,
+        47
+      ],
+      "countries": [
+        "Mongolia"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 2
+    },
+    {
+      "id": "east_europe",
+      "label": "Eastern European region",
+      "display_anchor_lon_lat": [
+        33,
+        49
+      ],
+      "countries": [
+        "Russia",
+        "Ukraine"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 3
+    },
+    {
+      "id": "central_europe",
+      "label": "Central Europe",
+      "display_anchor_lon_lat": [
+        19,
+        49
+      ],
+      "countries": [
+        "Poland",
+        "Hungary"
+      ],
+      "precision": "illustrative regional anchor, not an event location",
+      "mapped_event_count": 2
+    }
+  ],
+  "events": [
+    {
+      "id": "Q1127353",
+      "title": "Battle of Ad Decimum",
+      "commanders": [
+        "Belisarius"
+      ],
+      "era_ids": [
+        "eastern_rome"
+      ],
+      "modern_country_label": "Tunisia",
+      "region_id": "north_africa",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1127353",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q131386",
+      "title": "Battle of Alesia",
+      "commanders": [
+        "Julius Caesar"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "France",
+      "region_id": "western_europe",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q131386",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q179591",
+      "title": "Battle of Cannae",
+      "commanders": [
+        "Hannibal"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q179591",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q107143744",
+      "title": "Battle of Chakirmaut",
+      "commanders": [
+        "Genghis Khan"
+      ],
+      "era_ids": [
+        "mongol"
+      ],
+      "modern_country_label": "Mongolia",
+      "region_id": "inner_asia",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q107143744",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q9172907",
+      "title": "Battle of Dalan Baljut",
+      "commanders": [
+        "Genghis Khan"
+      ],
+      "era_ids": [
+        "mongol"
+      ],
+      "modern_country_label": "Mongolia",
+      "region_id": "inner_asia",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q9172907",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q385604",
+      "title": "Battle of Dara",
+      "commanders": [
+        "Belisarius"
+      ],
+      "era_ids": [
+        "eastern_rome"
+      ],
+      "modern_country_label": "Turkey",
+      "region_id": "anatolia_caucasus",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q385604",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2530973",
+      "title": "Battle of Emesa",
+      "commanders": [
+        "Aurelian"
+      ],
+      "era_ids": [
+        "imperial"
+      ],
+      "modern_country_label": "Syria",
+      "region_id": "levant",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2530973",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1030249",
+      "title": "Battle of Fahl",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Jordan",
+      "region_id": "levant",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1030249",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q179670",
+      "title": "Battle of Gaugamela",
+      "commanders": [
+        "Alexander the Great"
+      ],
+      "era_ids": [
+        "macedon"
+      ],
+      "modern_country_label": "Iraq",
+      "region_id": "west_asia",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q179670",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q201526",
+      "title": "Battle of Issus",
+      "commanders": [
+        "Alexander the Great"
+      ],
+      "era_ids": [
+        "macedon"
+      ],
+      "modern_country_label": "Turkey",
+      "region_id": "anatolia_caucasus",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q201526",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q159512",
+      "title": "Battle of Legnica",
+      "commanders": [
+        "Subutai"
+      ],
+      "era_ids": [
+        "mongol"
+      ],
+      "modern_country_label": "Poland",
+      "region_id": "central_europe",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q159512",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q705874",
+      "title": "Battle of Mohi",
+      "commanders": [
+        "Subutai"
+      ],
+      "era_ids": [
+        "mongol"
+      ],
+      "modern_country_label": "Hungary",
+      "region_id": "central_europe",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q705874",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q203681",
+      "title": "Battle of Pharsalus",
+      "commanders": [
+        "Julius Caesar",
+        "Pompey"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "Greece",
+      "region_id": "balkans",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q203681",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q213074",
+      "title": "Battle of the Hydaspes",
+      "commanders": [
+        "Alexander the Great"
+      ],
+      "era_ids": [
+        "macedon"
+      ],
+      "modern_country_label": "Pakistan",
+      "region_id": "south_asia",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q213074",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q488278",
+      "title": "Battle of Uhud",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Saudi Arabia",
+      "region_id": "arabia",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q488278",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q200056",
+      "title": "Battle of Zama",
+      "commanders": [
+        "Hannibal",
+        "Scipio Africanus"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Tunisia",
+      "region_id": "north_africa",
+      "highlight": true,
+      "catalog_url": "https://www.wikidata.org/wiki/Q200056",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2505574",
+      "title": "Ambiorix's Revolt",
+      "commanders": [
+        "Julius Caesar"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "Belgium",
+      "region_id": "western_europe",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2505574",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q999235",
+      "title": "Battle of Ager Falernus",
+      "commanders": [
+        "Hannibal"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q999235",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q888904",
+      "title": "Battle of Ajnadayn",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Israel",
+      "region_id": "levant",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q888904",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2570386",
+      "title": "Battle of al-Anbar",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Iraq",
+      "region_id": "west_asia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2570386",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2576269",
+      "title": "Battle of Ayn al-Tamr",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Iraq",
+      "region_id": "west_asia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2576269",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q728550",
+      "title": "Battle of Baecula",
+      "commanders": [
+        "Scipio Africanus"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Spain",
+      "region_id": "iberia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q728550",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q635028",
+      "title": "Battle of Bibracte",
+      "commanders": [
+        "Julius Caesar"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "France",
+      "region_id": "western_europe",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q635028",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2756897",
+      "title": "Battle of Bosra",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Jordan",
+      "region_id": "levant",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2756897",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q3696185",
+      "title": "Battle of Buzakha",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Saudi Arabia",
+      "region_id": "arabia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q3696185",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1265750",
+      "title": "Battle of Callinicum",
+      "commanders": [
+        "Belisarius"
+      ],
+      "era_ids": [
+        "eastern_rome"
+      ],
+      "modern_country_label": "Syria",
+      "region_id": "levant",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1265750",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q778730",
+      "title": "Battle of Canusium",
+      "commanders": [
+        "Hannibal"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q778730",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2026625",
+      "title": "Battle of Chains",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Kuwait",
+      "region_id": "west_asia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2026625",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q762600",
+      "title": "Battle of Fano",
+      "commanders": [
+        "Aurelian"
+      ],
+      "era_ids": [
+        "imperial"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q762600",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1974201",
+      "title": "Battle of Geronium",
+      "commanders": [
+        "Hannibal"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1974201",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q4871095",
+      "title": "Battle of Ghamra",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Egypt",
+      "region_id": "egypt",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q4871095",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1500202",
+      "title": "Battle of Grumentum",
+      "commanders": [
+        "Hannibal"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1500202",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2089132",
+      "title": "Battle of Hazir",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Syria",
+      "region_id": "levant",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2089132",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2599625",
+      "title": "Battle of Hira",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Iraq",
+      "region_id": "west_asia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2599625",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1055755",
+      "title": "Battle of Ilipa",
+      "commanders": [
+        "Scipio Africanus"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Spain",
+      "region_id": "iberia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1055755",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2273280",
+      "title": "Battle of Immae",
+      "commanders": [
+        "Aurelian"
+      ],
+      "era_ids": [
+        "imperial"
+      ],
+      "modern_country_label": "Turkey",
+      "region_id": "anatolia_caucasus",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2273280",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q123215",
+      "title": "Battle of Jaxartes",
+      "commanders": [
+        "Alexander the Great"
+      ],
+      "era_ids": [
+        "macedon"
+      ],
+      "modern_country_label": "Tajikistan",
+      "region_id": "central_asia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q123215",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q6399256",
+      "title": "Battle of Khalakhaljid Sands",
+      "commanders": [
+        "Genghis Khan"
+      ],
+      "era_ids": [
+        "mongol"
+      ],
+      "modern_country_label": null,
+      "region_id": null,
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q6399256",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q117884544",
+      "title": "Battle of Khankala",
+      "commanders": [
+        "Subutai"
+      ],
+      "era_ids": [
+        "mongol"
+      ],
+      "modern_country_label": "Russia",
+      "region_id": "east_europe",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q117884544",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q30641116",
+      "title": "Battle of Khunan",
+      "commanders": [
+        "Subutai"
+      ],
+      "era_ids": [
+        "mongol"
+      ],
+      "modern_country_label": null,
+      "region_id": null,
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q30641116",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q3310201",
+      "title": "Battle of Korakesion",
+      "commanders": [
+        "Pompey"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "Turkey",
+      "region_id": "anatolia_caucasus",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q3310201",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1267656",
+      "title": "Battle of Lake Benacus",
+      "commanders": [
+        "Aurelian"
+      ],
+      "era_ids": [
+        "imperial"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1267656",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q207250",
+      "title": "Battle of Lake Trasimene",
+      "commanders": [
+        "Hannibal"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q207250",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q60524412",
+      "title": "Battle of Lauron",
+      "commanders": [
+        "Pompey"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "Spain",
+      "region_id": "iberia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q60524412",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q3636519",
+      "title": "Battle of Marj al-Dibaj",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Syria",
+      "region_id": "levant",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q3636519",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q34588915",
+      "title": "Battle of Melantias",
+      "commanders": [
+        "Belisarius"
+      ],
+      "era_ids": [
+        "eastern_rome"
+      ],
+      "modern_country_label": "Turkey",
+      "region_id": "anatolia_caucasus",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q34588915",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2462109",
+      "title": "Battle of Morbihan",
+      "commanders": [
+        "Julius Caesar"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "France",
+      "region_id": "western_europe",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2462109",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1639459",
+      "title": "Battle of Mu'tah",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Jordan",
+      "region_id": "levant",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1639459",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q516760",
+      "title": "Battle of Munda",
+      "commanders": [
+        "Julius Caesar"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "Spain",
+      "region_id": "iberia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q516760",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q929265",
+      "title": "Battle of Naissus",
+      "commanders": [
+        "Aurelian"
+      ],
+      "era_ids": [
+        "imperial"
+      ],
+      "modern_country_label": "Serbia",
+      "region_id": "balkans",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q929265",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1591145",
+      "title": "Battle of New Carthage",
+      "commanders": [
+        "Scipio Africanus"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Spain",
+      "region_id": "iberia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1591145",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q11688220",
+      "title": "Battle of Petelia",
+      "commanders": [
+        "Hannibal"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q11688220",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q762458",
+      "title": "Battle of Ruspina",
+      "commanders": [
+        "Julius Caesar"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "Tunisia",
+      "region_id": "north_africa",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q762458",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2563577",
+      "title": "Battle of Samara Bend",
+      "commanders": [
+        "Subutai"
+      ],
+      "era_ids": [
+        "mongol"
+      ],
+      "modern_country_label": "Russia",
+      "region_id": "east_europe",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2563577",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q18890186",
+      "title": "Battle of Sanita-al-Uqab",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": null,
+      "region_id": null,
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q18890186",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2562531",
+      "title": "Battle of Saniyy",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Iraq",
+      "region_id": "west_asia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2562531",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q60524449",
+      "title": "Battle of Sucro",
+      "commanders": [
+        "Pompey"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "Spain",
+      "region_id": "iberia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q60524449",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q37644827",
+      "title": "Battle of Thannuris",
+      "commanders": [
+        "Belisarius"
+      ],
+      "era_ids": [
+        "eastern_rome"
+      ],
+      "modern_country_label": "Syria",
+      "region_id": "levant",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q37644827",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q55605047",
+      "title": "Battle of the Abas",
+      "commanders": [
+        "Pompey"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "Georgia",
+      "region_id": "anatolia_caucasus",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q55605047",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1274566",
+      "title": "Battle of the Arar",
+      "commanders": [
+        "Julius Caesar"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "France",
+      "region_id": "western_europe",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1274566",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1260622",
+      "title": "Battle of the Axona",
+      "commanders": [
+        "Julius Caesar"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "France",
+      "region_id": "western_europe",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1260622",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q192938",
+      "title": "Battle of the Granicus",
+      "commanders": [
+        "Alexander the Great"
+      ],
+      "era_ids": [
+        "macedon"
+      ],
+      "modern_country_label": "Turkey",
+      "region_id": "anatolia_caucasus",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q192938",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1353773",
+      "title": "Battle of the Great Plains",
+      "commanders": [
+        "Scipio Africanus"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Tunisia",
+      "region_id": "north_africa",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1353773",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q656787",
+      "title": "Battle of the Iron Bridge",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Turkey",
+      "region_id": "anatolia_caucasus",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q656787",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q570204",
+      "title": "Battle of the Kalka River",
+      "commanders": [
+        "Subutai"
+      ],
+      "era_ids": [
+        "mongol"
+      ],
+      "modern_country_label": "Ukraine",
+      "region_id": "east_europe",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q570204",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2707112",
+      "title": "Battle of the Lycus",
+      "commanders": [
+        "Pompey"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "Turkey",
+      "region_id": "anatolia_caucasus",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2707112",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q60792495",
+      "title": "Battle of the Pelorus",
+      "commanders": [
+        "Pompey"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "Georgia",
+      "region_id": "anatolia_caucasus",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q60792495",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1268733",
+      "title": "Battle of the Sabis",
+      "commanders": [
+        "Julius Caesar"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "France",
+      "region_id": "western_europe",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1268733",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q1362014",
+      "title": "Battle of the Silarus",
+      "commanders": [
+        "Hannibal"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q1362014",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q271873",
+      "title": "Battle of the Trebia",
+      "commanders": [
+        "Hannibal"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q271873",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q15197556",
+      "title": "Battle of the Uxian Defile",
+      "commanders": [
+        "Alexander the Great"
+      ],
+      "era_ids": [
+        "macedon"
+      ],
+      "modern_country_label": "Iran",
+      "region_id": "west_asia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q15197556",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2237798",
+      "title": "Battle of Thebes",
+      "commanders": [
+        "Alexander the Great"
+      ],
+      "era_ids": [
+        "macedon"
+      ],
+      "modern_country_label": "Greece",
+      "region_id": "balkans",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2237798",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q378957",
+      "title": "Battle of Ticinus",
+      "commanders": [
+        "Hannibal"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": "Italy",
+      "region_id": "italy",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q378957",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q598261",
+      "title": "Battle of Tricamarum",
+      "commanders": [
+        "Belisarius"
+      ],
+      "era_ids": [
+        "eastern_rome"
+      ],
+      "modern_country_label": "Tunisia",
+      "region_id": "north_africa",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q598261",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2542813",
+      "title": "Battle of Ullais",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Iraq",
+      "region_id": "west_asia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2542813",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q28668106",
+      "title": "Battle of Victumulae",
+      "commanders": [
+        "Hannibal"
+      ],
+      "era_ids": [
+        "punic"
+      ],
+      "modern_country_label": null,
+      "region_id": null,
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q28668106",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q51094830",
+      "title": "Battle of Voronezh River",
+      "commanders": [
+        "Subutai"
+      ],
+      "era_ids": [
+        "mongol"
+      ],
+      "modern_country_label": null,
+      "region_id": null,
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q51094830",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2542830",
+      "title": "Battle of Walaja",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Iraq",
+      "region_id": "west_asia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2542830",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q3696172",
+      "title": "Battle of Zafar",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Yemen",
+      "region_id": "arabia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q3696172",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q2080965",
+      "title": "Battle of Zumail",
+      "commanders": [
+        "Khalid ibn al-Walid"
+      ],
+      "era_ids": [
+        "caliphates"
+      ],
+      "modern_country_label": "Iraq",
+      "region_id": "west_asia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q2080965",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q107629208",
+      "title": "Irghiz River skirmish",
+      "commanders": [
+        "Subutai"
+      ],
+      "era_ids": [
+        "mongol"
+      ],
+      "modern_country_label": "Kazakhstan",
+      "region_id": "central_asia",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q107629208",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q28531438",
+      "title": "Siege of Oricum",
+      "commanders": [
+        "Julius Caesar"
+      ],
+      "era_ids": [
+        "republic"
+      ],
+      "modern_country_label": "Albania",
+      "region_id": "balkans",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q28531438",
+      "linkage": "strict_title_year"
+    },
+    {
+      "id": "Q6200334",
+      "title": "Siege of Pelium",
+      "commanders": [
+        "Alexander the Great"
+      ],
+      "era_ids": [
+        "macedon"
+      ],
+      "modern_country_label": "Albania",
+      "region_id": "balkans",
+      "highlight": false,
+      "catalog_url": "https://www.wikidata.org/wiki/Q6200334",
+      "linkage": "strict_title_year"
+    }
+  ],
+  "counts": {
+    "frames": 13,
+    "eras": 7,
+    "strict_distinct_events": 83,
+    "regional_events": 78,
+    "unmapped_events": 5,
+    "editorial_highlights": 16
+  },
+  "highlight_policy": "Editorial examples chosen for coverage of the selected commander groups; not a ranking or quantitative measure of importance.",
+  "notes": [
+    "State-map snapshots are not exact reconstructions of events.",
+    "The event layer groups source-linked events by commander/era and broad modern-country regions, independent of the selected map year.",
+    "Map anchor coordinates are illustrative regional centers, never battle coordinates.",
+    "Additional display-only frames were retrieved from the same pinned Historical basemaps repository; area calculations remain limited to results/territories.json.",
+    "Original map geometries are not redistributed; viewers retrieve the attributed pinned source file for the selected frame. Source is a historical work in progress, not independently validated."
+  ],
+  "event_sources": [
+    {
+      "name": "Historical Generals",
+      "url": "https://github.com/connor122721/historic-generals-wikiscraping",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "Every Battle in History",
+      "url": "https://github.com/Tristan-Hotham/every-battle",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "data_quality_note": "Strict catalog linkage is not independent historical confirmation. Events with no region remain list-only. Region anchors are broad illustrative labels; they are not event locations. The graphical map's state-year does not date the listed events."
+}
