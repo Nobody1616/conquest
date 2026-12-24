@@ -1,0 +1,47 @@
+{
+  "analysis_inputs": [
+    {
+      "file": "generals.csv",
+      "repository": "connor122721/historic-generals-wikiscraping",
+      "path": "data/generals.csv",
+      "commit": "4be6df4e0d7791c3fe25ff85a5311938884285d5",
+      "git_blob_sha": "004db08c232f1d78a098543f71421e8db1ff956e",
+      "raw_url": "https://raw.githubusercontent.com/connor122721/historic-generals-wikiscraping/4be6df4e0d7791c3fe25ff85a5311938884285d5/data/generals.csv",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Wikipedia contributors; connor122721"
+    },
+    {
+      "file": "battles.csv",
+      "repository": "connor122721/historic-generals-wikiscraping",
+      "path": "data/battles.csv",
+      "commit": "4be6df4e0d7791c3fe25ff85a5311938884285d5",
+      "git_blob_sha": "ced0f213d60ec499158621970cc7730fc0b74583",
+      "raw_url": "https://raw.githubusercontent.com/connor122721/historic-generals-wikiscraping/4be6df4e0d7791c3fe25ff85a5311938884285d5/data/battles.csv",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Wikipedia contributors; connor122721"
+    },
+    {
+      "file": "catalog.csv",
+      "repository": "Tristan-Hotham/every-battle",
+      "path": "data/battles.csv",
+      "commit": "a83e829feb1b71495dd27e2656c9d1d3255b70e2",
+      "git_blob_sha": "88b10dbac3cfc4f40d52b8f57c918cdff416c7dd",
+      "raw_url": "https://raw.githubusercontent.com/Tristan-Hotham/every-battle/a83e829feb1b71495dd27e2656c9d1d3255b70e2/data/battles.csv",
+      "license": "CC BY 4.0",
+      "attribution": "Wikidata contributors (CC0); Tristan Hotham"
+    }
+  ],
+  "observed_inventory": {
+    "generals_csv_rows": 19420,
+    "battles_csv_rows": 13067,
+    "catalog_csv_rows": 20202,
+    "catalog_missing_english_label": 1431,
+    "catalog_missing_year": 4328
+  },
+  "planned_geospatial_source": {
+    "repository": "Seshat-Global-History-Databank/cliopatria",
+    "commit": "04b4e06bb4cce4f4834a057efbd23d4453619256",
+    "license": "CC BY 4.0",
+    "status": "Not yet integrated"
+  }
+}
