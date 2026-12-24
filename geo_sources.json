@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "source": {
+    "name": "Historical basemaps",
+    "author": "aourednik and contributors",
+    "repository": "https://github.com/aourednik/historical-basemaps",
+    "commit": "2bc211ee968eef5706857a171e68c199ae47c80f",
+    "repository_license": "GPL-3.0",
+    "notes": "Source incorporates multiple historical map sources; original geometry is not redistributed. Source data are approximate and not a census of political territory. See source README."
+  },
+  "inputs": [
+    {
+      "year": -400,
+      "file": "world_bc400.geojson",
+      "path": "geojson/world_bc400.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc400.geojson",
+      "git_blob_sha": "7605f63fab39dd0f8c1f8e2c8a93886ff34a9fd9",
+      "labels": [
+        "Roman Republic",
+        "Carthaginian Empire",
+        "Achaemenid Empire"
+      ]
+    },
+    {
+      "year": -323,
+      "file": "world_bc323.geojson",
+      "path": "geojson/world_bc323.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc323.geojson",
+      "git_blob_sha": "2f0474308fb3ce3a0f6cef89653c941876bdb43d",
+      "labels": [
+        "Rome",
+        "Carthaginian Empire",
+        "Empire of Alexander"
+      ]
+    },
+    {
+      "year": -300,
+      "file": "world_bc300.geojson",
+      "path": "geojson/world_bc300.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc300.geojson",
+      "git_blob_sha": "a6a93c3fc5bbca208c9e80c26e0dbfd562ee91be",
+      "labels": [
+        "Roman Republic",
+        "Carthaginian Empire",
+        "Kingdom of Antigonus",
+        "Kingdom of Lysimachus",
+        "Ptolemaic Kingdom",
+        "Seleucid Kingdom"
+      ]
+    },
+    {
+      "year": -200,
+      "file": "world_bc200.geojson",
+      "path": "geojson/world_bc200.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc200.geojson",
+      "git_blob_sha": "c0b624c4df0b74fac50c1736e65f8c41666846df",
+      "labels": [
+        "Rome",
+        "Carthage",
+        "Macedon and Hellenic League",
+        "Ptolemaic Kingdom",
+        "Seleucid Kingdom"
+      ]
+    },
+    {
+      "year": -100,
+      "file": "world_bc100.geojson",
+      "path": "geojson/world_bc100.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc100.geojson",
+      "git_blob_sha": "74cc5b5c4a1412b3ceb5179b8c3875ed2035e5e7",
+      "labels": [
+        "Roman Republic",
+        "Ptolemaic Kingdom",
+        "Seleucid Kingdom"
+      ]
+    },
+    {
+      "year": -1,
+      "file": "world_bc1.geojson",
+      "path": "geojson/world_bc1.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_bc1.geojson",
+      "git_blob_sha": "fb014dbd41d0a86f73de57efdbbe9952341653d4",
+      "labels": [
+        "Roman Empire"
+      ]
+    },
+    {
+      "year": 1200,
+      "file": "world_1200.geojson",
+      "path": "geojson/world_1200.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_1200.geojson",
+      "git_blob_sha": "bc10a1689d3de3a84ea88ccedf5a7bbc066431b0",
+      "labels": [
+        "Mongol Empire"
+      ],
+      "exclude_from_comparison": true,
+      "reason": "Source labels this snapshot Mongol Empire, before the conventional 1206 formation date. Retain for audit only."
+    },
+    {
+      "year": 1279,
+      "file": "world_1279.geojson",
+      "path": "geojson/world_1279.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_1279.geojson",
+      "git_blob_sha": "a2d1bcc0ca4c487adf1cfdf34bfb5ccac10509a4",
+      "labels": [
+        "Great Khanate",
+        "Chagatai Khanate",
+        "Ilkhanate",
+        "Khanate of the Golden Horde"
+      ]
+    },
+    {
+      "year": 1300,
+      "file": "world_1300.geojson",
+      "path": "geojson/world_1300.geojson",
+      "raw_url": "https://raw.githubusercontent.com/aourednik/historical-basemaps/2bc211ee968eef5706857a171e68c199ae47c80f/geojson/world_1300.geojson",
+      "git_blob_sha": "a6cce36670aa365898624546a1a9879ec9aa51fd",
+      "labels": [
+        "Great Khanate",
+        "Chagatai Khanate",
+        "Ilkhanate",
+        "Khanate of the Golden Horde"
+      ]
+    }
+  ],
+  "historical_context": [
+    {
+      "title": "The Rise of Chinggis Khan and the United Empire, 1206–1260",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-the-mongol-empire/rise-of-chinggis-khan-and-the-united-empire-12061260/40F64848E13817221B45FB39EA4EC88E"
+    },
+    {
+      "title": "Asia for Educators: Chinggis Khan",
+      "url": "https://afe.easia.columbia.edu/mongols/pop/genghis/genghis_pop.htm"
+    },
+    {
+      "title": "Art of the Hellenistic Age and the Hellenistic Tradition",
+      "url": "https://www.metmuseum.org/pt/essays/art-of-the-hellenistic-age-and-the-hellenistic-tradition"
+    },
+    {
+      "title": "Hannibal, Oxford Classical Dictionary",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.2930"
+    },
+    {
+      "title": "Punic Wars, Oxford Classical Dictionary",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.5433"
+    }
+  ],
+  "planned_validation": {
+    "source": "Cliopatria",
+    "repository": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+    "status": "pending; GitHub connector could not fetch large archive"
+  }
+}
