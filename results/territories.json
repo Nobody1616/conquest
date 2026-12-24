@@ -1,0 +1,416 @@
+{
+  "analysis": "conquest-geospatial-v0.1",
+  "source_commit": "2bc211ee968eef5706857a171e68c199ae47c80f",
+  "snapshot_count": 9,
+  "selected_label_snapshot_pairs": 30,
+  "approximate_border_pairs": 30,
+  "excluded_pairs": 1,
+  "unit": "km²",
+  "round_to_km2": 1000,
+  "area_method": "spherical trapezoidal approximation; gross feature area, not spatial union",
+  "rows": [
+    {
+      "year": -400,
+      "source_label": "Roman Republic",
+      "map_area_km2_rounded": 7000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -400,
+      "source_label": "Carthaginian Empire",
+      "map_area_km2_rounded": 631000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -400,
+      "source_label": "Achaemenid Empire",
+      "map_area_km2_rounded": 6022000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -323,
+      "source_label": "Rome",
+      "map_area_km2_rounded": 17000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -323,
+      "source_label": "Carthaginian Empire",
+      "map_area_km2_rounded": 690000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -323,
+      "source_label": "Empire of Alexander",
+      "map_area_km2_rounded": 4975000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -300,
+      "source_label": "Roman Republic",
+      "map_area_km2_rounded": 38000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -300,
+      "source_label": "Carthaginian Empire",
+      "map_area_km2_rounded": 682000,
+      "feature_count": 3,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -300,
+      "source_label": "Kingdom of Antigonus",
+      "map_area_km2_rounded": 729000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -300,
+      "source_label": "Kingdom of Lysimachus",
+      "map_area_km2_rounded": 118000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -300,
+      "source_label": "Ptolemaic Kingdom",
+      "map_area_km2_rounded": 549000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -300,
+      "source_label": "Seleucid Kingdom",
+      "map_area_km2_rounded": 3457000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -200,
+      "source_label": "Rome",
+      "map_area_km2_rounded": 518000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -200,
+      "source_label": "Carthage",
+      "map_area_km2_rounded": 86000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -200,
+      "source_label": "Macedon and Hellenic League",
+      "map_area_km2_rounded": 153000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -200,
+      "source_label": "Ptolemaic Kingdom",
+      "map_area_km2_rounded": 600000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -200,
+      "source_label": "Seleucid Kingdom",
+      "map_area_km2_rounded": 1753000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -100,
+      "source_label": "Roman Republic",
+      "map_area_km2_rounded": 1224000,
+      "feature_count": 2,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -100,
+      "source_label": "Ptolemaic Kingdom",
+      "map_area_km2_rounded": 607000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -100,
+      "source_label": "Seleucid Kingdom",
+      "map_area_km2_rounded": 1591000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": -1,
+      "source_label": "Roman Empire",
+      "map_area_km2_rounded": 4300000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": 1200,
+      "source_label": "Mongol Empire",
+      "map_area_km2_rounded": 5381000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": true,
+      "exclusion_reason": "Source labels this snapshot Mongol Empire, before the conventional 1206 formation date. Retain for audit only."
+    },
+    {
+      "year": 1279,
+      "source_label": "Great Khanate",
+      "map_area_km2_rounded": 10493000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": 1279,
+      "source_label": "Chagatai Khanate",
+      "map_area_km2_rounded": 3321000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": 1279,
+      "source_label": "Ilkhanate",
+      "map_area_km2_rounded": 3784000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": 1279,
+      "source_label": "Khanate of the Golden Horde",
+      "map_area_km2_rounded": 5248000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": 1300,
+      "source_label": "Great Khanate",
+      "map_area_km2_rounded": 10493000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": 1300,
+      "source_label": "Chagatai Khanate",
+      "map_area_km2_rounded": 3321000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": 1300,
+      "source_label": "Ilkhanate",
+      "map_area_km2_rounded": 3784000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    },
+    {
+      "year": 1300,
+      "source_label": "Khanate of the Golden Horde",
+      "map_area_km2_rounded": 5248000,
+      "feature_count": 1,
+      "border_precision_codes": [
+        1
+      ],
+      "excluded_from_comparison": false
+    }
+  ],
+  "series": {
+    "roman_polity": [
+      {
+        "year": -400,
+        "source_label": "Roman Republic",
+        "map_area_km2_rounded": 7000
+      },
+      {
+        "year": -323,
+        "source_label": "Rome",
+        "map_area_km2_rounded": 17000
+      },
+      {
+        "year": -300,
+        "source_label": "Roman Republic",
+        "map_area_km2_rounded": 38000
+      },
+      {
+        "year": -200,
+        "source_label": "Rome",
+        "map_area_km2_rounded": 518000
+      },
+      {
+        "year": -100,
+        "source_label": "Roman Republic",
+        "map_area_km2_rounded": 1224000
+      },
+      {
+        "year": -1,
+        "source_label": "Roman Empire",
+        "map_area_km2_rounded": 4300000
+      }
+    ],
+    "carthaginian_polity": [
+      {
+        "year": -400,
+        "source_label": "Carthaginian Empire",
+        "map_area_km2_rounded": 631000
+      },
+      {
+        "year": -323,
+        "source_label": "Carthaginian Empire",
+        "map_area_km2_rounded": 690000
+      },
+      {
+        "year": -300,
+        "source_label": "Carthaginian Empire",
+        "map_area_km2_rounded": 682000
+      },
+      {
+        "year": -200,
+        "source_label": "Carthage",
+        "map_area_km2_rounded": 86000
+      }
+    ]
+  },
+  "mongol_successor_geometry_audit": [
+    {
+      "source_label": "Great Khanate",
+      "first_year": 1279,
+      "second_year": 1300,
+      "identical_geometry": false,
+      "first_area_km2_rounded": 10493000,
+      "second_area_km2_rounded": 10493000
+    },
+    {
+      "source_label": "Chagatai Khanate",
+      "first_year": 1279,
+      "second_year": 1300,
+      "identical_geometry": true,
+      "first_area_km2_rounded": 3321000,
+      "second_area_km2_rounded": 3321000
+    },
+    {
+      "source_label": "Ilkhanate",
+      "first_year": 1279,
+      "second_year": 1300,
+      "identical_geometry": true,
+      "first_area_km2_rounded": 3784000,
+      "second_area_km2_rounded": 3784000
+    },
+    {
+      "source_label": "Khanate of the Golden Horde",
+      "first_year": 1279,
+      "second_year": 1300,
+      "identical_geometry": true,
+      "first_area_km2_rounded": 5248000,
+      "second_area_km2_rounded": 5248000
+    }
+  ],
+  "identical_successor_geometries": 3,
+  "same_rounded_successor_areas": 4,
+  "limitations": [
+    "All selected boundaries are coded approximate (source BORDERPRECISION=1).",
+    "Map years are coarse snapshots, not years of individual campaigns.",
+    "Multiple same-name features are summed, not unioned; potential overlap is unresolved.",
+    "Different source labels do not guarantee consistent political or legal entity definitions.",
+    "Successor states are shown separately; their areas are not added as an empire total.",
+    "Identical source geometries imply no new spatial detail in this dataset, not no historical change.",
+    "The 1200 Mongol Empire label is excluded from comparisons because of chronology uncertainty.",
+    "The area measurements are a description of source polygons; independent historical validation is pending."
+  ]
+}
