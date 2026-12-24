@@ -2,7 +2,7 @@
 
 **An exploratory study of historical military outcomes, political geography and data reliability.**
 
-[Deutsch: Projekt einfach erklärt](docs/README-DE.md) · [Methodology](docs/methodology.md) · [Territorial case studies](docs/territorial-analysis.md) · [Dashboard data](results/dashboard-data.json)
+[Deutsch: Projekt einfach erklärt](docs/README-DE.md) · [Methodology](docs/methodology.md) · [Territorial case studies](docs/territorial-analysis.md) · [Dashboard data](results/dashboard-data.json) · [Atlas map data](results/atlas-map.json)
 
 | Scope | Data quality | Spatial analysis |
 | :--- | :--- | :--- |
@@ -13,7 +13,7 @@
 
 A reproducible Python data pipeline that compares recorded outcomes for ten ancient and medieval commanders, audits how well two public event catalogs agree, and analyzes historical political boundaries. The repository includes downloadable-source manifests, tests, case studies and a frontend-ready JSON export for an interactive research report.
 
-**Status:** analysis and data export complete for this prototype; interactive dashboard not yet deployed. Independent territory validation and manual candidate review remain open.
+**Status:** analysis, dashboard export and atlas map export complete for this prototype; interactive dashboard not yet deployed. Independent territory validation and manual candidate review remain open.
 
 ## 2. Why it was built
 
@@ -34,7 +34,7 @@ flowchart TD
     E[Historical Basemaps GeoJSON] --> F[Python: calculate and audit map areas]
     D --> G[Aggregate JSON results]
     F --> G
-    G --> H[Dashboard data export]
+    G --> H[Dashboard and atlas data exports]
     G --> I[Case studies and methodology]
     H -.-> J[Planned Lovable research dashboard]
 ```
@@ -48,7 +48,7 @@ flowchart TD
 | [Historical basemaps](https://github.com/aourednik/historical-basemaps) | Approximate historical political boundaries |
 | [Historical references](docs/territorial-analysis.md) | Oxford, Metropolitan Museum of Art, Cambridge and Columbia University context |
 
-Source versions, Git blob hashes, attribution and licenses: [CSV sources](sources.json) · [map sources](geo_sources.json).
+Source versions, Git blob hashes, attribution and licenses: [CSV sources](sources.json) · [map sources](geo_sources.json) · [atlas sources](atlas_sources.json).
 
 ### Reproduce the analysis
 
@@ -59,6 +59,7 @@ python analysis.py --download
 python candidate_audit.py
 python territory_analysis.py --download
 python export_dashboard_data.py
+python atlas_export.py
 python -m unittest discover -s tests -v
 ```
 
@@ -84,7 +85,8 @@ No paid API or third-party Python package is required. The scripts check pinned 
 | Outcome sensitivity | Hannibal: 17/27 wins (62.96%) in the primary source vs 9/12 (75.00%) within the linked subset |
 | Political geography | 30 selected label/snapshot pairs; all have approximate boundaries |
 | Geometry reuse | 3 of 4 Mongol successor-state geometries exactly identical across 1279/1300 source snapshots |
-| Software checks | 16 automated tests passed locally |
+| Atlas export | 13 source-map snapshots, 7 historical contexts, 78 region-linked events (out of 83 strict distinct links) |
+| Software checks | 19 automated tests passed locally |
 
 These findings describe the input data and matching process—not a complete historical record, causal relationship, verified ranking of military ability, or proof that unmatched events did not occur.
 
@@ -93,12 +95,13 @@ These findings describe the input data and matching process—not a complete his
 - [Full methodology and limitations](docs/methodology.md)
 - [Territorial case studies: Rome, Carthage, Alexander, Mongol successor states](docs/territorial-analysis.md)
 - [Source linkage results](results/summary.json) · [candidate audit](results/candidate-audit.json) · [territory results](results/territories.json)
-- [Lovable dashboard build brief](docs/lovable-prompt.md) · [single dashboard JSON export](results/dashboard-data.json)
+- [Atlas-first Lovable redesign](docs/lovable-redesign.md) · [atlas map documentation](docs/atlas-map.md) · [atlas map JSON export](results/atlas-map.json)
+- [Original Lovable build brief](docs/lovable-prompt.md) · [dashboard JSON export](results/dashboard-data.json)
 
 ### Next steps
 
 1. Independently review possible catalog links and validate territory estimates against Cliopatria.
-2. Build and verify the static interactive dashboard using the aggregate export.
+2. Build and verify the atlas-first interactive dashboard using the aggregate and map exports; browser runtime retrieval still needs to be tested.
 3. Publish the live demo and update this README with screenshots.
 
 **Transparency:** AI assistance was used for the code, analysis and documentation. Full source CSVs and map snapshots were read through GitHub; local Python checks used relevant source projections, and full network-based reproduction with the pinned raw URLs remains to be tested. The collected test results are local, not a claim of CI status.
