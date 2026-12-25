@@ -2,7 +2,7 @@
 
 **An exploratory study of historical military outcomes, political geography and data reliability.**
 
-[Deutsch: Projekt einfach erklärt](docs/README-DE.md) · [Methodology](docs/methodology.md) · [Territorial case studies](docs/territorial-analysis.md) · [Dashboard data](results/dashboard-data.json) · [Atlas map data](results/atlas-map.json)
+[Deutsch: Projekt einfach erklärt](docs/README-DE.md) · [Methodology](docs/methodology.md) · [Source inventory & downloads](docs/source-intake.md) · [Territorial case studies](docs/territorial-analysis.md) · [Dashboard data](results/dashboard-data.json) · [Atlas map data](results/atlas-map.json)
 
 | Scope | Data quality | Spatial analysis |
 | :--- | :--- | :--- |
@@ -100,7 +100,7 @@ These findings describe the input data and matching process—not a complete his
 
 ### Next steps
 
-1. Independently review possible catalog links and validate territory estimates against Cliopatria.
+1. Acquire and inspect the additional sources using the [source intake plan](docs/source-intake.md); review possible catalog links and compare territory estimates against Cliopatria and Taagepera where comparable.
 2. Build and verify the atlas-first interactive dashboard using the aggregate and map exports; browser runtime retrieval still needs to be tested.
 3. Publish the live demo and update this README with screenshots.
 
