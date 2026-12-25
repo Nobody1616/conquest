@@ -111,7 +111,7 @@ def summarize(manifest, snapshots):
             "Successor states are shown separately; their areas are not added as an empire total.",
             "Identical source geometries imply no new spatial detail in this dataset, not no historical change.",
             "The 1200 Mongol Empire label is excluded from comparisons because of chronology uncertainty.",
-            "The area measurements are a description of source polygons; independent historical validation is pending."
+            "The area measurements are a description of source polygons; compare with research-v2.json; independent historical validation remains open."
         ],
     }
 

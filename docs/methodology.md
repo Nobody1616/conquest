@@ -67,7 +67,7 @@ Outputs: [candidate audit](../results/candidate-audit.json) · [code](../candida
 
 ## Presentation export
 
-`export_dashboard_data.py` combines the three aggregate result JSON files, verifies their overlapping counts, and produces a single frontend-ready JSON with schema version 1.0. The Lovable brief specifies how to present the results without turning review candidates into confirmed links or inventing missing historical data. The dashboard itself is not yet built or deployed.
+`export_dashboard_data.py` combines the three aggregate result JSON files, verifies their overlapping counts, and produces a single frontend-ready JSON with schema version 1.0, including the additive research_v2 object when available. The Lovable brief specifies how to present the results without turning review candidates into confirmed links or inventing missing historical data. The dashboard itself is not yet built or deployed.
 
 ## Data and provenance
 
@@ -77,7 +77,7 @@ Three CSV inputs from two projects, pinned to verified Git commit and blob hashe
 - Every Battle in History: Wikidata contributors (CC0), compiled by Tristan Hotham; catalog CC BY 4.0. Credit and source links are retained.
 - The input files are downloaded on demand rather than republished. Only aggregate outputs are committed.
 - Historical basemaps (repository GPL-3.0, aourednik and contributors): source of nine historical snapshots; original geometry not republished. [Geospatial source manifest](../geo_sources.json).
-- [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria), CC BY 4.0, is planned as a second historical border source; retrieval of the large archive failed, so independent geometric validation is pending.
+- [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria), CC BY 4.0, was initially unavailable. It is now retrieved and compared in [research v2](research-v2.md); this is a cross-source comparison, not proof of historical accuracy.
 - Published comparison: [Ethan Arsht (2017)](https://medium.com/data-science/napoleon-was-the-best-general-ever-and-the-math-proves-it-86efed303eeb). That earlier analysis also acknowledged gaps in coverage, especially around the Mongol figures.
 
 ## Reproduce
@@ -104,7 +104,8 @@ The initial results were calculated from the full source CSVs via GitHub, then c
 - [x] Generate candidate matches for unresolved events and audit threshold sensitivity.
 - [ ] Manually validate candidates using explicit independent sources; no precision/recall estimate yet.
 - [x] Analyze historical map snapshots from Historical basemaps and document uncertainty.
-- [ ] Validate against Cliopatria and review possible polygon overlap.
+- [x] Compare with Cliopatria (research v2).
+- [ ] Review possible polygon overlap and source ancestry; independent historical validation remains open.
 - [x] Add three preliminary historical case studies on the distinction between recorded results and political continuity.
 - [ ] Build a static interactive research report using the verified results.
 

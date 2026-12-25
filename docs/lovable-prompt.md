@@ -37,7 +37,7 @@ Important verified overview values (compute from the JSON; these are sanity chec
 - 9 historical map snapshots, 30 selected political-label/year pairs, 30 coded approximate. One 1200 snapshot is excluded from comparative conclusions; display its exclusion reason only in the source audit.
 - 3 of 4 Mongol successor-state geometries exactly identical between the two selected source snapshots; all 4 approximate areas coincide at the reporting precision.
 - Hannibal's recorded win fraction is 17/27 (62.96%) in the primary source and 9/12 (75%) in the linked subset. Different denominators and incomplete evidence; no causal inference.
-- Do not claim Cliopatria is used in current calculations. It is only a planned independent comparison.
+- Cliopatria is now used in the separate research_v2 analysis. Render its data only from research_v2, not as independent historical validation. See [research-v2 brief](lovable-research-v2.md).
 
 ## Visual direction
 
@@ -89,7 +89,7 @@ Three case study sections:
 - **Alexander and the successor kingdoms**: one selected approximately 4.98 million km² mapped snapshot followed by separate successor labels and their individual mapped areas at 300 BCE. Do not sum potentially overlapping political units; the sources do not provide a validated combined area.
 - **Mongol successor states**: 1279/1300 side-by-side table or dot chart from `mongol_successor_geometry_audit`. Use a small status marker where identical_geometry is true. Explain why a recorded identical geometry does not prove no historical change.
 
-Display "All selected boundaries approximate" with a link to the methodology and Historical basemaps source. Separate the exclusion note (1200 Mongol Empire label) and the planned independent source validation. Do not show 1200 area in comparisons.
+Display "All selected boundaries approximate" with a link to the methodology and Historical basemaps source. Separate the exclusion note (1200 Mongol Empire label) and the cross-source comparison now in research_v2 (not independent validation). Do not show 1200 area in comparisons.
 
 ### 5. Methodology and sources
 

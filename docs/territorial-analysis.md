@@ -44,7 +44,7 @@ Historical context: [Ruth W. Dunnell, The Rise of Chinggis Khan and the United E
 
 ## 5. Next steps
 
-- Compare area estimates against Cliopatria; retrieval of its large compressed archive via the connected GitHub tool failed.
+- The original retrieval problem was resolved. [Research v2](research-v2.md) compares compatible snapshot areas with Cliopatria; independent validation is not established.
 - Review historical entity matching and potential feature overlaps before deriving finer claims.
 - Present the results as an interactive, accessible historical data story; use uncertainty labels and discrete source snapshots rather than misleading year-to-year interpolation.
 

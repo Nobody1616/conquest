@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "retrieved": "2026-12-25",
+  "notes": "Original files are not republished. SHA-256 pins the precise archived snapshot; mutable upstream URLs may later change. For Seshat the Polaris workbook is the used source, not the login-restricted social-complexity CSV. The code repository license is not assumed to cover all underlying data. Only selected derived summaries are published.",
+  "inputs": [
+    {
+      "name": "Taagepera Empire Sizes",
+      "path": "Planned/Taagepera/empsizes.xls",
+      "url": "https://irows.ucr.edu/research/citemp/data/empsizes.xls",
+      "reference": "https://irows.ucr.edu/papers/irows22/irows22.htm",
+      "sha256": "311c445d33c8de79cc144ae86a9bdc0a7e768af7f7ea7458d1aed21cd8b82e6c",
+      "size_bytes": 151552,
+      "license_note": "Check original source before redistribution"
+    },
+    {
+      "name": "Chandler City Population Sizes",
+      "path": "Planned/Taagepera/citypopsizes.xls",
+      "url": "https://irows.ucr.edu/research/citemp/data/citypopsizes.xls",
+      "reference": "https://irows.ucr.edu/papers/irows22/irows22.htm",
+      "sha256": "69792abf870c24cde6cce83570041c7f2f5a2d504f77445b482e3c7adbd06cf8",
+      "size_bytes": 485376,
+      "license_note": "Check original source before redistribution"
+    },
+    {
+      "name": "Cliopatria",
+      "path": "Planned/Cliopatria/cliopatria.geojson.zip",
+      "url": "https://raw.githubusercontent.com/Seshat-Global-History-Databank/cliopatria/04b4e06bb4cce4f4834a057efbd23d4453619256/cliopatria.geojson.zip",
+      "reference": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "sha256": "20d8e38baf8ea958d149883bc9b8e10f72c703bfdc79cb655b4fe16534c2f003",
+      "size_bytes": 47151553,
+      "license_note": "CC BY 4.0, see upstream LICENSE.md"
+    },
+    {
+      "name": "Pleiades places",
+      "path": "Planned/Pleiades/pleiades-places-latest.csv.gz",
+      "url": "https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz",
+      "reference": "https://pleiades.stoa.org/downloads",
+      "sha256": "a0588f4ff3a51b307a2020656fdd2703bd6f1eb562a6a34f21d32519e3d31c75",
+      "size_bytes": 6864637,
+      "license_note": "CC BY 3.0; snapshot, cite original contributors and version/date"
+    },
+    {
+      "name": "Pleiades names",
+      "path": "Planned/Pleiades/pleiades-names-latest.csv.gz",
+      "url": "https://atlantides.org/downloads/pleiades/dumps/pleiades-names-latest.csv.gz",
+      "reference": "https://pleiades.stoa.org/downloads",
+      "sha256": "21ce7480b6a9f154ec6c86e30aac1cdff8357c90226999a4038a225e913a4ab2",
+      "size_bytes": 3897227,
+      "license_note": "CC BY 3.0; snapshot, cite original contributors and version/date"
+    },
+    {
+      "name": "Seshat Polaris 2026 (alternate XLSX; not identical to Social Complexity CSV)",
+      "path": "Planned/Seshat/Polaris2026.xlsx",
+      "url": "https://raw.githubusercontent.com/Seshat-Global-History-Databank/build_polaris_dataset/main/Polaris2026.xlsx",
+      "reference": "https://github.com/Seshat-Global-History-Databank/build_polaris_dataset",
+      "sha256": "cf60c9f76eeda6db545521831a9201e65c64d2b74d4aeb55445cd2b564456c41",
+      "size_bytes": 2899093,
+      "license_note": "Check upstream workbook terms before republication"
+    }
+  ],
+  "method_references": [
+    {
+      "name": "Bennett et al. 2025, Cliopatria",
+      "url": "https://doi.org/10.1038/s41597-025-04516-9",
+      "use": "data format and area methodology"
+    },
+    {
+      "name": "Taagepera 1978, Systematics of size",
+      "url": "https://escholarship.org/uc/item/8vx325vq",
+      "use": "area unit: million square kilometers (Mm²)"
+    },
+    {
+      "name": "Upward sweeps of empire and city growth",
+      "url": "https://irows.ucr.edu/papers/irows22/irows22.htm",
+      "use": "links to both Taagepera and Chandler files and source provenance"
+    },
+    {
+      "name": "Seshat data portal",
+      "url": "https://seshatdatabank.info/data",
+      "use": "Polaris-2026 release description"
+    },
+    {
+      "name": "Pleiades downloads",
+      "url": "https://pleiades.stoa.org/downloads",
+      "use": "place and name export meaning and CC BY 3.0 attribution"
+    }
+  ]
+}

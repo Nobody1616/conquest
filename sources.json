@@ -42,7 +42,7 @@
     "repository": "Seshat-Global-History-Databank/cliopatria",
     "commit": "04b4e06bb4cce4f4834a057efbd23d4453619256",
     "license": "CC BY 4.0",
-    "status": "Not yet integrated"
+    "status": "Integrated in research-v2.json as a comparative source; not independent historical validation"
   },
   "geospatial_analysis": {
     "source": "Historical basemaps",
@@ -50,6 +50,6 @@
     "manifest": "geo_sources.json",
     "result": "results/territories.json",
     "status": "Integrated: 9 snapshots, 30 selected label-year pairs",
-    "note": "Original geometries not republished; Cliopatria independent comparison remains pending."
+    "note": "Original geometries not republished; comparative analysis is in results/research-v2.json; independent historical validation remains open."
   }
 }

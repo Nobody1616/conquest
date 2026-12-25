@@ -15,7 +15,7 @@ Wir wollten herausfinden, ob historische militärische Erfolge berühmter Feldhe
 | Historical Basemaps | Historische Grenzen als GeoJSON-Kartenflächen | Wir berechnen näherungsweise Flächen historischer politischer Einheiten. |
 | Historische Referenzen | Einordnungen von Universitäten und Museen | Wir trennen militärische Ergebniszahlen von politischer Geschichte. |
 
-**Wichtig:** Die beiden Ereignis-Kataloge basieren auf Wikipedia bzw. Wikidata und sind deshalb keine vollständig unabhängigen historischen Belege. Cliopatria ist noch nicht integriert; dessen große Datei konnte nicht über den aktuellen GitHub-Zugang geladen werden.
+**Wichtig:** Die beiden Ereignis-Kataloge basieren auf Wikipedia bzw. Wikidata und sind deshalb keine vollständig unabhängigen historischen Belege. Cliopatria wurde inzwischen vollständig geladen und mit den bisherigen Karten verglichen. Die neue Analyse enthält außerdem Taagepera, Seshat Polaris sowie Pleiades und Chandler. [Ergebnisse und Methodik der Erweiterung](research-v2.md).
 
 [Alle Datenquellen mit exakten Versionen](../sources.json) · [Kartendatenquellen](../geo_sources.json)
 
@@ -64,13 +64,22 @@ Ein weiteres Ergebnis: Drei von vier betrachteten mongolischen Nachfolgestaaten 
 
 [Ausführliche historische Fallstudien](territorial-analysis.md)
 
-### Schritt 5: Das Dashboard vorbereiten
+### Schritt 5: Weitere wissenschaftliche Datensätze vergleichen (Research v2)
+
+- **22 von 30** bisherigen Flächenpaaren konnten wir mit Cliopatria vergleichen. Die mediane absolute Abweichung beträgt 23,06 %. Damit ist nicht bewiesen, welche Karte richtig ist.
+- **19** ausgewählte Flächenwerte aus Taageperas Original-Excel-Datei wurden für dieselben Jahre mit Cliopatria verglichen. Die mediane absolute Abweichung beträgt 18,16 % bezogen auf die publizierten Schätzungen.
+- Im Polaris-2026-Workbook haben 16 von 18 ausgewählten politischen Kontexten zugeordnete IDs. Von 177 relevanten nichtleeren Codierungen liegen 60 im angegebenen Zeitraum, 110 sind nicht oder nur teilweise datiert und 7 liegen außerhalb.
+- Pleiades und Chandlers Daten zeigen für acht Städte 24 von 40 möglichen Bevölkerungsbeobachtungen. Fehlende Werte bleiben frei.
+
+[Ausführliche Datenaufbereitung und Quellen](research-v2.md) · [Rohdatenverzeichnis](source-intake.md)
+
+### Schritt 6: Das Dashboard vorbereiten
 
 Die Ergebnisse sind in einer einzigen Datei [dashboard-data.json](../results/dashboard-data.json) gebündelt. Damit muss Lovable keine Zahlen erfinden oder neu berechnen. Der Frontend-Auftrag ist in [lovable-prompt.md](lovable-prompt.md) enthalten.
 
 ## Was wurde geprüft?
 
-16 Softwaretests wurden lokal erfolgreich ausgeführt. Sie prüfen unter anderem Jahresumrechnung, Datenabgleich, Ähnlichkeitsschwellen, Flächenberechnung und Konsistenz des Dashboard-Exports. Die historischen Daten selbst wurden nicht vollständig historisch verifiziert; unabhängige Quellenprüfung und der vollständige Wiederholungsdownload sind noch offen.
+Alle Originaldateien wurden erneut vollständig eingelesen. 25 lokale Softwaretests wurden erfolgreich ausgeführt (19 ursprüngliche und 6 neue). Sie prüfen unter anderem Jahresumrechnung, Datenabgleich, Ähnlichkeitsschwellen, Flächenberechnung und Konsistenz des Dashboard-Exports. Die historischen Daten selbst wurden nicht vollständig historisch verifiziert; unabhängige historische Quellenprüfung bleibt offen. Die vollständigen Originaldateien wurden erneut eingelesen.
 
 ## So kannst du das in einem Bewerbungsgespräch erklären
 

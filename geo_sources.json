@@ -148,6 +148,6 @@
   "planned_validation": {
     "source": "Cliopatria",
     "repository": "https://github.com/Seshat-Global-History-Databank/cliopatria",
-    "status": "pending; GitHub connector could not fetch large archive"
+    "status": "Retrieved and used in research-v2.json through a reviewed polity-year crosswalk; source independence and historical accuracy are not established."
   }
 }

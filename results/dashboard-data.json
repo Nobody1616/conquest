@@ -5,7 +5,7 @@
     "subtitle": "Historical outcomes, political geography, and source reliability",
     "repository": "https://github.com/Nobody1616/conquest",
     "scope": "Exploratory historical data analysis; not a ranking, prediction, or census.",
-    "status": "Analysis prototype; candidate review and independent territory validation pending."
+    "status": "Extended research analyses complete; manual event review and independent historical validation pending."
   },
   "linkage": {
     "analysis": "conquest-v0.1",
@@ -794,7 +794,7 @@
       "Successor states are shown separately; their areas are not added as an empire total.",
       "Identical source geometries imply no new spatial detail in this dataset, not no historical change.",
       "The 1200 Mongol Empire label is excluded from comparisons because of chronology uncertainty.",
-      "The area measurements are a description of source polygons; independent historical validation is pending."
+      "The area measurements are a description of source polygons; compare with research-v2.json; independent historical validation remains open."
     ]
   },
   "sources": [
@@ -819,14 +819,1464 @@
     {
       "name": "Cliopatria",
       "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
-      "role": "Pending independent territory comparison; not used for current results",
+      "role": "Compared historical polity polygons and source area estimates",
       "license": "CC BY 4.0"
+    },
+    {
+      "name": "Taagepera's empire sizes (UCR)",
+      "url": "https://irows.ucr.edu/papers/irows22/irows22.htm",
+      "role": "Selected published footprint estimates compared for the same years",
+      "license": "Underlying data reuse terms not independently established; no raw workbook redistribution"
+    },
+    {
+      "name": "Chandler's historical city populations (UCR)",
+      "url": "https://irows.ucr.edu/papers/irows22/irows22.htm",
+      "role": "Selected historical urban population estimates",
+      "license": "Underlying data reuse terms not independently established; no raw workbook redistribution"
+    },
+    {
+      "name": "Pleiades",
+      "url": "https://pleiades.stoa.org/downloads",
+      "role": "Reviewed settlement IDs and name-form coverage",
+      "license": "CC BY 3.0; Pleiades contributors"
+    },
+    {
+      "name": "Seshat Polaris 2026",
+      "url": "https://seshatdatabank.info/data",
+      "role": "Context-variable coding coverage audit; not republishing original values",
+      "license": "Verify underlying data terms; no raw workbook redistribution"
     }
   ],
   "documentation": {
     "methodology": "https://github.com/Nobody1616/conquest/blob/main/docs/methodology.md",
     "territorial_case_studies": "https://github.com/Nobody1616/conquest/blob/main/docs/territorial-analysis.md",
     "pinned_sources": "https://github.com/Nobody1616/conquest/blob/main/sources.json",
-    "pinned_map_sources": "https://github.com/Nobody1616/conquest/blob/main/geo_sources.json"
+    "pinned_map_sources": "https://github.com/Nobody1616/conquest/blob/main/geo_sources.json",
+    "research_v2": "https://github.com/Nobody1616/conquest/blob/main/docs/research-v2.md",
+    "extended_sources": "https://github.com/Nobody1616/conquest/blob/main/extended_sources.json"
+  },
+  "research_v2": {
+    "schema_version": "2.0",
+    "title": "CONQUEST – cross-source research",
+    "source_manifest": "extended_sources.json",
+    "cliopatria_inventory": {
+      "feature_count": 13246,
+      "polity_feature_count": 12869,
+      "unique_polity_labels": 1594
+    },
+    "map_comparison": {
+      "rows": [
+        {
+          "year": -400,
+          "basemaps_label": "Roman Republic",
+          "basemaps_area_km2_rounded": 7000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Roman Republic",
+          "clio_valid_from": -500,
+          "clio_valid_to": -338,
+          "clio_reported_km2": 1097,
+          "clio_spherical_km2": 1095,
+          "clio_wikidata": "Q17167",
+          "difference_pct_vs_clio": 539.27,
+          "difference_km2": 5905
+        },
+        {
+          "year": -400,
+          "basemaps_label": "Carthaginian Empire",
+          "basemaps_area_km2_rounded": 631000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Carthage",
+          "clio_valid_from": -404,
+          "clio_valid_to": -384,
+          "clio_reported_km2": 202957,
+          "clio_spherical_km2": 202930,
+          "clio_wikidata": "Q2429397",
+          "difference_pct_vs_clio": 210.94,
+          "difference_km2": 428070
+        },
+        {
+          "year": -400,
+          "basemaps_label": "Achaemenid Empire",
+          "basemaps_area_km2_rounded": 6022000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Achaemenid Empire",
+          "clio_valid_from": -404,
+          "clio_valid_to": -384,
+          "clio_reported_km2": 4993207,
+          "clio_spherical_km2": 4994122,
+          "clio_wikidata": "Q389688",
+          "difference_pct_vs_clio": 20.58,
+          "difference_km2": 1027878
+        },
+        {
+          "year": -323,
+          "basemaps_label": "Rome",
+          "basemaps_area_km2_rounded": 17000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Roman Republic",
+          "clio_valid_from": -323,
+          "clio_valid_to": -319,
+          "clio_reported_km2": 10526,
+          "clio_spherical_km2": 10511,
+          "clio_wikidata": "Q17167",
+          "difference_pct_vs_clio": 61.74,
+          "difference_km2": 6489
+        },
+        {
+          "year": -323,
+          "basemaps_label": "Carthaginian Empire",
+          "basemaps_area_km2_rounded": 690000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Carthage",
+          "clio_valid_from": -331,
+          "clio_valid_to": -308,
+          "clio_reported_km2": 198217,
+          "clio_spherical_km2": 198192,
+          "clio_wikidata": "Q2429397",
+          "difference_pct_vs_clio": 248.15,
+          "difference_km2": 491808
+        },
+        {
+          "year": -323,
+          "basemaps_label": "Empire of Alexander",
+          "basemaps_area_km2_rounded": 4975000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Macedonian Empire",
+          "clio_valid_from": -323,
+          "clio_valid_to": -319,
+          "clio_reported_km2": 4701684,
+          "clio_spherical_km2": 4704101,
+          "clio_wikidata": "Q83958",
+          "difference_pct_vs_clio": 5.76,
+          "difference_km2": 270899
+        },
+        {
+          "year": -300,
+          "basemaps_label": "Roman Republic",
+          "basemaps_area_km2_rounded": 38000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Roman Republic",
+          "clio_valid_from": -301,
+          "clio_valid_to": -292,
+          "clio_reported_km2": 32057,
+          "clio_spherical_km2": 32010,
+          "clio_wikidata": "Q17167",
+          "difference_pct_vs_clio": 18.71,
+          "difference_km2": 5990
+        },
+        {
+          "year": -300,
+          "basemaps_label": "Carthaginian Empire",
+          "basemaps_area_km2_rounded": 682000,
+          "basemaps_feature_count": 3,
+          "status": "matched",
+          "clio_label": "Carthage",
+          "clio_valid_from": -301,
+          "clio_valid_to": -278,
+          "clio_reported_km2": 207848,
+          "clio_spherical_km2": 207818,
+          "clio_wikidata": "Q2429397",
+          "difference_pct_vs_clio": 228.17,
+          "difference_km2": 474182
+        },
+        {
+          "year": -300,
+          "basemaps_label": "Kingdom of Antigonus",
+          "basemaps_area_km2_rounded": 729000,
+          "basemaps_feature_count": 1,
+          "status": "not_equivalent_or_unreviewed_label"
+        },
+        {
+          "year": -300,
+          "basemaps_label": "Kingdom of Lysimachus",
+          "basemaps_area_km2_rounded": 118000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Kingdom of Lysimachus",
+          "clio_valid_from": -301,
+          "clio_valid_to": -292,
+          "clio_reported_km2": 410947,
+          "clio_spherical_km2": 410468,
+          "clio_wikidata": "Q32133",
+          "difference_pct_vs_clio": -71.25,
+          "difference_km2": -292468
+        },
+        {
+          "year": -300,
+          "basemaps_label": "Ptolemaic Kingdom",
+          "basemaps_area_km2_rounded": 549000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Ptolemaic Kingdom",
+          "clio_valid_from": -301,
+          "clio_valid_to": -292,
+          "clio_reported_km2": 703538,
+          "clio_spherical_km2": 704400,
+          "clio_wikidata": "Q2320005",
+          "difference_pct_vs_clio": -22.06,
+          "difference_km2": -155400
+        },
+        {
+          "year": -300,
+          "basemaps_label": "Seleucid Kingdom",
+          "basemaps_area_km2_rounded": 3457000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Seleucid Empire",
+          "clio_valid_from": -301,
+          "clio_valid_to": -292,
+          "clio_reported_km2": 2976075,
+          "clio_spherical_km2": 2977211,
+          "clio_wikidata": "Q93180",
+          "difference_pct_vs_clio": 16.12,
+          "difference_km2": 479789
+        },
+        {
+          "year": -200,
+          "basemaps_label": "Rome",
+          "basemaps_area_km2_rounded": 518000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Roman Republic",
+          "clio_valid_from": -202,
+          "clio_valid_to": -198,
+          "clio_reported_km2": 594647,
+          "clio_spherical_km2": 594192,
+          "clio_wikidata": "Q17167",
+          "difference_pct_vs_clio": -12.82,
+          "difference_km2": -76192
+        },
+        {
+          "year": -200,
+          "basemaps_label": "Carthage",
+          "basemaps_area_km2_rounded": 86000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Carthage",
+          "clio_valid_from": -202,
+          "clio_valid_to": -198,
+          "clio_reported_km2": 140194,
+          "clio_spherical_km2": 140201,
+          "clio_wikidata": "Q2429397",
+          "difference_pct_vs_clio": -38.66,
+          "difference_km2": -54201
+        },
+        {
+          "year": -200,
+          "basemaps_label": "Macedon and Hellenic League",
+          "basemaps_area_km2_rounded": 153000,
+          "basemaps_feature_count": 1,
+          "status": "not_equivalent_or_unreviewed_label"
+        },
+        {
+          "year": -200,
+          "basemaps_label": "Ptolemaic Kingdom",
+          "basemaps_area_km2_rounded": 600000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Ptolemaic Kingdom",
+          "clio_valid_from": -202,
+          "clio_valid_to": -198,
+          "clio_reported_km2": 779418,
+          "clio_spherical_km2": 780420,
+          "clio_wikidata": "Q2320005",
+          "difference_pct_vs_clio": -23.12,
+          "difference_km2": -180420
+        },
+        {
+          "year": -200,
+          "basemaps_label": "Seleucid Kingdom",
+          "basemaps_area_km2_rounded": 1753000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Seleucid Empire",
+          "clio_valid_from": -202,
+          "clio_valid_to": -198,
+          "clio_reported_km2": 2276068,
+          "clio_spherical_km2": 2276713,
+          "clio_wikidata": "Q93180",
+          "difference_pct_vs_clio": -23.0,
+          "difference_km2": -523713
+        },
+        {
+          "year": -100,
+          "basemaps_label": "Roman Republic",
+          "basemaps_area_km2_rounded": 1224000,
+          "basemaps_feature_count": 2,
+          "status": "matched",
+          "clio_label": "Roman Republic",
+          "clio_valid_from": -110,
+          "clio_valid_to": -92,
+          "clio_reported_km2": 1187146,
+          "clio_spherical_km2": 1185830,
+          "clio_wikidata": "Q17167",
+          "difference_pct_vs_clio": 3.22,
+          "difference_km2": 38170
+        },
+        {
+          "year": -100,
+          "basemaps_label": "Ptolemaic Kingdom",
+          "basemaps_area_km2_rounded": 607000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Ptolemaic Kingdom",
+          "clio_valid_from": -110,
+          "clio_valid_to": -92,
+          "clio_reported_km2": 565783,
+          "clio_spherical_km2": 566659,
+          "clio_wikidata": "Q2320005",
+          "difference_pct_vs_clio": 7.12,
+          "difference_km2": 40341
+        },
+        {
+          "year": -100,
+          "basemaps_label": "Seleucid Kingdom",
+          "basemaps_area_km2_rounded": 1591000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Seleucid Empire",
+          "clio_valid_from": -110,
+          "clio_valid_to": -92,
+          "clio_reported_km2": 91958,
+          "clio_spherical_km2": 91970,
+          "clio_wikidata": "Q93180",
+          "difference_pct_vs_clio": 1629.91,
+          "difference_km2": 1499030
+        },
+        {
+          "year": -1,
+          "basemaps_label": "Roman Empire",
+          "basemaps_area_km2_rounded": 4300000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Roman Empire",
+          "clio_valid_from": -14,
+          "clio_valid_to": 0,
+          "clio_reported_km2": 3479492,
+          "clio_spherical_km2": 3476323,
+          "clio_wikidata": "Q2277",
+          "difference_pct_vs_clio": 23.69,
+          "difference_km2": 823677
+        },
+        {
+          "year": 1200,
+          "basemaps_label": "Mongol Empire",
+          "basemaps_area_km2_rounded": 5381000,
+          "basemaps_feature_count": 1,
+          "status": "excluded_existing_audit"
+        },
+        {
+          "year": 1279,
+          "basemaps_label": "Great Khanate",
+          "basemaps_area_km2_rounded": 10493000,
+          "basemaps_feature_count": 1,
+          "status": "not_equivalent_or_unreviewed_label"
+        },
+        {
+          "year": 1279,
+          "basemaps_label": "Chagatai Khanate",
+          "basemaps_area_km2_rounded": 3321000,
+          "basemaps_feature_count": 1,
+          "status": "missing_at_year"
+        },
+        {
+          "year": 1279,
+          "basemaps_label": "Ilkhanate",
+          "basemaps_area_km2_rounded": 3784000,
+          "basemaps_feature_count": 1,
+          "status": "missing_at_year"
+        },
+        {
+          "year": 1279,
+          "basemaps_label": "Khanate of the Golden Horde",
+          "basemaps_area_km2_rounded": 5248000,
+          "basemaps_feature_count": 1,
+          "status": "missing_at_year"
+        },
+        {
+          "year": 1300,
+          "basemaps_label": "Great Khanate",
+          "basemaps_area_km2_rounded": 10493000,
+          "basemaps_feature_count": 1,
+          "status": "not_equivalent_or_unreviewed_label"
+        },
+        {
+          "year": 1300,
+          "basemaps_label": "Chagatai Khanate",
+          "basemaps_area_km2_rounded": 3321000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Chagatai Khanate",
+          "clio_valid_from": 1294,
+          "clio_valid_to": 1325,
+          "clio_reported_km2": 2460790,
+          "clio_spherical_km2": 2457690,
+          "clio_wikidata": "Q487829",
+          "difference_pct_vs_clio": 35.13,
+          "difference_km2": 863310
+        },
+        {
+          "year": 1300,
+          "basemaps_label": "Ilkhanate",
+          "basemaps_area_km2_rounded": 3784000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Ilkhanate",
+          "clio_valid_from": 1294,
+          "clio_valid_to": 1304,
+          "clio_reported_km2": 3942097,
+          "clio_spherical_km2": 3943136,
+          "clio_wikidata": "Q178084",
+          "difference_pct_vs_clio": -4.04,
+          "difference_km2": -159136
+        },
+        {
+          "year": 1300,
+          "basemaps_label": "Khanate of the Golden Horde",
+          "basemaps_area_km2_rounded": 5248000,
+          "basemaps_feature_count": 1,
+          "status": "matched",
+          "clio_label": "Golden Horde",
+          "clio_valid_from": 1294,
+          "clio_valid_to": 1304,
+          "clio_reported_km2": 4933878,
+          "clio_spherical_km2": 4917937,
+          "clio_wikidata": "Q79965",
+          "difference_pct_vs_clio": 6.71,
+          "difference_km2": 330063
+        }
+      ],
+      "status_counts": {
+        "matched": 22,
+        "not_equivalent_or_unreviewed_label": 4,
+        "excluded_existing_audit": 1,
+        "missing_at_year": 3
+      },
+      "matched": 22,
+      "median_absolute_pct": 23.06,
+      "within_25_pct": 13
+    },
+    "published_area_comparison": {
+      "workbook_total_rows": 701,
+      "rows": [
+        {
+          "year": -500,
+          "taagepera_label": "Achaemenid Persia",
+          "clio_label": "Achaemenid Empire",
+          "status": "matched",
+          "clio_valid_from": -500,
+          "clio_valid_to": -481,
+          "clio_reported_km2": 5552964,
+          "clio_spherical_km2": 5554751,
+          "clio_wikidata": "Q389688",
+          "published_estimate_km2": 5500000,
+          "published_reference": "Taagepera, 1979:  121",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": 1.0
+        },
+        {
+          "year": -390,
+          "taagepera_label": "Achaemenid Persia",
+          "clio_label": "Achaemenid Empire",
+          "status": "matched",
+          "clio_valid_from": -404,
+          "clio_valid_to": -384,
+          "clio_reported_km2": 4993207,
+          "clio_spherical_km2": 4994122,
+          "clio_wikidata": "Q389688",
+          "published_estimate_km2": 3600000,
+          "published_reference": "Taagepera, 1979:  121",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": 38.73
+        },
+        {
+          "year": -330,
+          "taagepera_label": "Alexander",
+          "clio_label": "Macedonian Empire",
+          "status": "matched",
+          "clio_valid_from": -331,
+          "clio_valid_to": -327,
+          "clio_reported_km2": 218098,
+          "clio_spherical_km2": 217769,
+          "clio_wikidata": "Q83958",
+          "published_estimate_km2": 2500000,
+          "published_reference": "Taagepera, 1979:  121",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": -91.29
+        },
+        {
+          "year": -323,
+          "taagepera_label": "Alexander",
+          "clio_label": "Macedonian Empire",
+          "status": "matched",
+          "clio_valid_from": -323,
+          "clio_valid_to": -319,
+          "clio_reported_km2": 4701684,
+          "clio_spherical_km2": 4704101,
+          "clio_wikidata": "Q83958",
+          "published_estimate_km2": 5200000,
+          "published_reference": "Taagepera, 1979:  121",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": -9.54
+        },
+        {
+          "year": -400,
+          "taagepera_label": "Carthage",
+          "clio_label": "Carthage",
+          "status": "matched",
+          "clio_valid_from": -404,
+          "clio_valid_to": -384,
+          "clio_reported_km2": 202957,
+          "clio_spherical_km2": 202930,
+          "clio_wikidata": "Q2429397",
+          "published_estimate_km2": 100000,
+          "published_reference": "Taagepera, 1979:  125",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": 102.93
+        },
+        {
+          "year": -220,
+          "taagepera_label": "Carthage",
+          "clio_label": "Carthage",
+          "status": "matched",
+          "clio_valid_from": -230,
+          "clio_valid_to": -219,
+          "clio_reported_km2": 345870,
+          "clio_spherical_km2": 345756,
+          "clio_wikidata": "Q2429397",
+          "published_estimate_km2": 300000,
+          "published_reference": "Taagepera, 1979:  125",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": 15.25
+        },
+        {
+          "year": -200,
+          "taagepera_label": "Rome",
+          "clio_label": "Roman Republic",
+          "status": "matched",
+          "clio_valid_from": -202,
+          "clio_valid_to": -198,
+          "clio_reported_km2": 594647,
+          "clio_spherical_km2": 594192,
+          "clio_wikidata": "Q17167",
+          "published_estimate_km2": 360000,
+          "published_reference": "Taagepera, 1979:  125",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": 65.05
+        },
+        {
+          "year": -100,
+          "taagepera_label": "Rome",
+          "clio_label": "Roman Republic",
+          "status": "matched",
+          "clio_valid_from": -110,
+          "clio_valid_to": -92,
+          "clio_reported_km2": 1187146,
+          "clio_spherical_km2": 1185830,
+          "clio_wikidata": "Q17167",
+          "published_estimate_km2": 1200000,
+          "published_reference": "Taagepera, 1979:  125",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": -1.18
+        },
+        {
+          "year": 117,
+          "taagepera_label": "Rome",
+          "clio_label": "Roman Empire",
+          "status": "matched",
+          "clio_valid_from": 117,
+          "clio_valid_to": 126,
+          "clio_reported_km2": 5263422,
+          "clio_spherical_km2": 5258596,
+          "clio_wikidata": "Q2277",
+          "published_estimate_km2": 5000000,
+          "published_reference": "Taagepera, 1979:  125",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": 5.17
+        },
+        {
+          "year": 275,
+          "taagepera_label": "Rome",
+          "clio_label": "Roman Empire",
+          "status": "matched",
+          "clio_valid_from": 270,
+          "clio_valid_to": 282,
+          "clio_reported_km2": 3445317,
+          "clio_spherical_km2": 3443257,
+          "clio_wikidata": "Q2277",
+          "published_estimate_km2": 4500000,
+          "published_reference": "Taagepera, 1979:  125",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": -23.48
+        },
+        {
+          "year": -270,
+          "taagepera_label": "Seleucid",
+          "clio_label": "Seleucid Empire",
+          "status": "matched",
+          "clio_valid_from": -277,
+          "clio_valid_to": -265,
+          "clio_reported_km2": 2692046,
+          "clio_spherical_km2": 2692562,
+          "clio_wikidata": "Q93180",
+          "published_estimate_km2": 3200000,
+          "published_reference": "Taagepera, 1979:  121",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": -15.86
+        },
+        {
+          "year": -100,
+          "taagepera_label": "Seleucid",
+          "clio_label": "Seleucid Empire",
+          "status": "matched",
+          "clio_valid_from": -110,
+          "clio_valid_to": -92,
+          "clio_reported_km2": 91958,
+          "clio_spherical_km2": 91970,
+          "clio_wikidata": "Q93180",
+          "published_estimate_km2": 100000,
+          "published_reference": "Taagepera, 1979:  121",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": -8.03
+        },
+        {
+          "year": -301,
+          "taagepera_label": "Ptolemaic Egypt",
+          "clio_label": "Ptolemaic Kingdom",
+          "status": "matched",
+          "clio_valid_from": -301,
+          "clio_valid_to": -292,
+          "clio_reported_km2": 703538,
+          "clio_spherical_km2": 704400,
+          "clio_wikidata": "Q2320005",
+          "published_estimate_km2": 1000000,
+          "published_reference": "Taagepera, 1979:  125",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": -29.56
+        },
+        {
+          "year": -180,
+          "taagepera_label": "Ptolemaic Egypt",
+          "clio_label": "Ptolemaic Kingdom",
+          "status": "matched",
+          "clio_valid_from": -188,
+          "clio_valid_to": -171,
+          "clio_reported_km2": 569480,
+          "clio_spherical_km2": 570218,
+          "clio_wikidata": "Q2320005",
+          "published_estimate_km2": 800000,
+          "published_reference": "Taagepera, 1979:  125",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": -28.72
+        },
+        {
+          "year": 1227,
+          "taagepera_label": "Mongol-Yuan",
+          "clio_label": "Mongol Empire",
+          "status": "matched",
+          "clio_valid_from": 1227,
+          "clio_valid_to": 1235,
+          "clio_reported_km2": 14120160,
+          "clio_spherical_km2": 14080975,
+          "clio_wikidata": "Q12557",
+          "published_estimate_km2": 13500000,
+          "published_reference": "Taagepera, 1997:  494",
+          "published_uncertainty_range": [
+            12000000,
+            15000000
+          ],
+          "difference_pct_vs_estimate": 4.3
+        },
+        {
+          "year": 1250,
+          "taagepera_label": "Mongol-Yuan",
+          "clio_label": "Mongol Empire",
+          "status": "matched",
+          "clio_valid_from": 1250,
+          "clio_valid_to": 1259,
+          "clio_reported_km2": 24047305,
+          "clio_spherical_km2": 23994844,
+          "clio_wikidata": "Q12557",
+          "published_estimate_km2": 18500000,
+          "published_reference": "Taagepera, 1997:  499",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": 29.7
+        },
+        {
+          "year": 1310,
+          "taagepera_label": "Golden Horde",
+          "clio_label": "Golden Horde",
+          "status": "matched",
+          "clio_valid_from": 1305,
+          "clio_valid_to": 1313,
+          "clio_reported_km2": 4926098,
+          "clio_spherical_km2": 4910187,
+          "clio_wikidata": "Q79965",
+          "published_estimate_km2": 6000000,
+          "published_reference": "Taagepera, 1997:  498",
+          "published_uncertainty_range": [
+            5700000,
+            6300000
+          ],
+          "difference_pct_vs_estimate": -18.16
+        },
+        {
+          "year": 1310,
+          "taagepera_label": "Chagatai",
+          "clio_label": "Chagatai Khanate",
+          "status": "matched",
+          "clio_valid_from": 1294,
+          "clio_valid_to": 1325,
+          "clio_reported_km2": 2460790,
+          "clio_spherical_km2": 2457690,
+          "clio_wikidata": "Q487829",
+          "published_estimate_km2": 3500000,
+          "published_reference": "Taagepera, 1997:  499",
+          "published_uncertainty_range": [
+            2500000,
+            4500000
+          ],
+          "difference_pct_vs_estimate": -29.78
+        },
+        {
+          "year": 1310,
+          "taagepera_label": "Il-Khan",
+          "clio_label": "Ilkhanate",
+          "status": "matched",
+          "clio_valid_from": 1305,
+          "clio_valid_to": 1313,
+          "clio_reported_km2": 3710558,
+          "clio_spherical_km2": 3711783,
+          "clio_wikidata": "Q178084",
+          "published_estimate_km2": 3750000,
+          "published_reference": "Taagepera, 1997:  500",
+          "published_uncertainty_range": [
+            null,
+            null
+          ],
+          "difference_pct_vs_estimate": -1.02
+        }
+      ],
+      "status_counts": {
+        "matched": 19
+      },
+      "matched": 19,
+      "median_absolute_pct": 18.16,
+      "within_25_pct": 11
+    },
+    "seshat_context_coverage": {
+      "workbook_polity_rows": 626,
+      "workbook_social_complexity_rows": 26033,
+      "selected_variables": [
+        "polity_territory",
+        "polity_population",
+        "population_of_the_largest_settlement",
+        "administrative_level",
+        "settlement_hierarchy",
+        "formal_legal_code",
+        "full_time_bureaucrat",
+        "market",
+        "written_record"
+      ],
+      "polities": [
+        {
+          "label": "Achaemenid Empire",
+          "polity_id": "ir_achaemenid_emp",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 12,
+          "nonempty_rows": 12,
+          "dated_inside_period_rows": 5,
+          "undated_or_partial_rows": 7,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Macedonian Empire",
+          "polity_id": "gr_macedonian_emp",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 7,
+          "selected_variable_count": 9,
+          "coding_rows": 11,
+          "nonempty_rows": 11,
+          "dated_inside_period_rows": 1,
+          "undated_or_partial_rows": 4,
+          "outside_period_rows": 6,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Carthage",
+          "status": "no_reviewed_id",
+          "polity_id": null
+        },
+        {
+          "label": "Early Roman Republic",
+          "polity_id": "it_roman_rep_1",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 17,
+          "nonempty_rows": 17,
+          "dated_inside_period_rows": 12,
+          "undated_or_partial_rows": 5,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Middle Roman Republic",
+          "polity_id": "it_roman_rep_2",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 10,
+          "nonempty_rows": 10,
+          "dated_inside_period_rows": 1,
+          "undated_or_partial_rows": 8,
+          "outside_period_rows": 1,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Late Roman Republic",
+          "polity_id": "it_roman_rep_3",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 9,
+          "nonempty_rows": 9,
+          "dated_inside_period_rows": 0,
+          "undated_or_partial_rows": 9,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Roman Principate",
+          "polity_id": "it_roman_principate",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 16,
+          "nonempty_rows": 16,
+          "dated_inside_period_rows": 10,
+          "undated_or_partial_rows": 6,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Roman Dominate",
+          "polity_id": "tr_roman_dominate",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 9,
+          "nonempty_rows": 9,
+          "dated_inside_period_rows": 1,
+          "undated_or_partial_rows": 8,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "East Roman Empire",
+          "polity_id": "tr_east_roman_emp",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 15,
+          "nonempty_rows": 15,
+          "dated_inside_period_rows": 9,
+          "undated_or_partial_rows": 6,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Rashidun Caliphate",
+          "status": "no_reviewed_id",
+          "polity_id": null
+        },
+        {
+          "label": "Mongol Empire",
+          "polity_id": "mn_mongol_emp",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 7,
+          "selected_variable_count": 9,
+          "coding_rows": 8,
+          "nonempty_rows": 7,
+          "dated_inside_period_rows": 0,
+          "undated_or_partial_rows": 7,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Great Yuan",
+          "polity_id": "cn_yuan_dyn",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 9,
+          "nonempty_rows": 9,
+          "dated_inside_period_rows": 3,
+          "undated_or_partial_rows": 6,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Ilkhanate",
+          "polity_id": "ir_il_khanate",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 9,
+          "nonempty_rows": 9,
+          "dated_inside_period_rows": 2,
+          "undated_or_partial_rows": 7,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Chagatai Khanate",
+          "polity_id": "uz_chagatai_khanate",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 8,
+          "selected_variable_count": 9,
+          "coding_rows": 8,
+          "nonempty_rows": 8,
+          "dated_inside_period_rows": 2,
+          "undated_or_partial_rows": 6,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Golden Horde",
+          "polity_id": "ru_golden_horde",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 9,
+          "nonempty_rows": 9,
+          "dated_inside_period_rows": 1,
+          "undated_or_partial_rows": 8,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 0
+        },
+        {
+          "label": "Seleucid Empire",
+          "polity_id": "ir_seleucid_emp",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 11,
+          "nonempty_rows": 11,
+          "dated_inside_period_rows": 2,
+          "undated_or_partial_rows": 9,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 2
+        },
+        {
+          "label": "Ptolemaic Kingdom I",
+          "polity_id": "eg_ptolemaic_k_1",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 10,
+          "nonempty_rows": 10,
+          "dated_inside_period_rows": 2,
+          "undated_or_partial_rows": 8,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 2
+        },
+        {
+          "label": "Ptolemaic Kingdom II",
+          "polity_id": "eg_ptolemaic_k_2",
+          "status": "matched",
+          "variable_count_with_nonempty_value": 9,
+          "selected_variable_count": 9,
+          "coding_rows": 15,
+          "nonempty_rows": 15,
+          "dated_inside_period_rows": 9,
+          "undated_or_partial_rows": 6,
+          "outside_period_rows": 0,
+          "reversed_interval_rows": 0,
+          "source_flagged_nonempty_rows": 2
+        }
+      ],
+      "matched_polities": 16,
+      "selected_polities": 18,
+      "nonempty_rows": 177,
+      "date_quality": {
+        "within_polity_period": 60,
+        "undated_or_partial": 110,
+        "outside_polity_period": 7
+      },
+      "variables": [
+        {
+          "variable": "polity_territory",
+          "rows": 31,
+          "nonempty_rows": 31,
+          "within_polity_period": 23,
+          "outside_polity_period": 2,
+          "undated_or_partial": 6
+        },
+        {
+          "variable": "polity_population",
+          "rows": 27,
+          "nonempty_rows": 26,
+          "within_polity_period": 18,
+          "outside_polity_period": 2,
+          "undated_or_partial": 6
+        },
+        {
+          "variable": "population_of_the_largest_settlement",
+          "rows": 23,
+          "nonempty_rows": 23,
+          "undated_or_partial": 6,
+          "within_polity_period": 16,
+          "outside_polity_period": 1
+        },
+        {
+          "variable": "administrative_level",
+          "rows": 17,
+          "nonempty_rows": 17,
+          "undated_or_partial": 15,
+          "outside_polity_period": 2
+        },
+        {
+          "variable": "settlement_hierarchy",
+          "rows": 18,
+          "nonempty_rows": 18,
+          "undated_or_partial": 15,
+          "within_polity_period": 3
+        },
+        {
+          "variable": "formal_legal_code",
+          "rows": 15,
+          "nonempty_rows": 15,
+          "undated_or_partial": 15
+        },
+        {
+          "variable": "full_time_bureaucrat",
+          "rows": 15,
+          "nonempty_rows": 15,
+          "undated_or_partial": 15
+        },
+        {
+          "variable": "market",
+          "rows": 16,
+          "nonempty_rows": 16,
+          "undated_or_partial": 16
+        },
+        {
+          "variable": "written_record",
+          "rows": 16,
+          "nonempty_rows": 16,
+          "undated_or_partial": 16
+        }
+      ],
+      "note": "Counts of coding coverage only. Nonempty does not mean correct; undated rows are not assigned an arbitrary year. Original Seshat values are not republished."
+    },
+    "urban_context": {
+      "workbook_rows": 4455,
+      "pleiades_place_rows": 42573,
+      "pleiades_name_rows": 44810,
+      "selected_cities": 8,
+      "selected_years": [
+        -430,
+        -200,
+        100,
+        500,
+        1300
+      ],
+      "available_estimates": 24,
+      "possible_estimates": 40,
+      "cities": [
+        {
+          "city": "Rome",
+          "pleiades_id": "423025",
+          "pleiades_url": "https://pleiades.stoa.org/places/423025",
+          "pleiades_title": "Roma",
+          "distinct_name_forms": 7,
+          "estimates": [
+            {
+              "year": -430,
+              "population_estimate": 35000,
+              "status": "estimate",
+              "reference_page": "461"
+            },
+            {
+              "year": -200,
+              "population_estimate": 150000,
+              "status": "estimate",
+              "reference_page": "462"
+            },
+            {
+              "year": 100,
+              "population_estimate": 450000,
+              "status": "estimate",
+              "reference_page": "463"
+            },
+            {
+              "year": 500,
+              "population_estimate": 100000,
+              "status": "estimate",
+              "reference_page": "465"
+            },
+            {
+              "year": 1300,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            }
+          ]
+        },
+        {
+          "city": "Alexandria",
+          "pleiades_id": "727070",
+          "pleiades_url": "https://pleiades.stoa.org/places/727070",
+          "pleiades_title": "Alexandria",
+          "distinct_name_forms": 11,
+          "estimates": [
+            {
+              "year": -430,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            },
+            {
+              "year": -200,
+              "population_estimate": 300000,
+              "status": "estimate",
+              "reference_page": "462"
+            },
+            {
+              "year": 100,
+              "population_estimate": 250000,
+              "status": "estimate",
+              "reference_page": "463"
+            },
+            {
+              "year": 500,
+              "population_estimate": 100000,
+              "status": "estimate",
+              "reference_page": "465"
+            },
+            {
+              "year": 1300,
+              "population_estimate": 65000,
+              "status": "estimate",
+              "reference_page": "474"
+            }
+          ]
+        },
+        {
+          "city": "Carthage",
+          "pleiades_id": "314921",
+          "pleiades_url": "https://pleiades.stoa.org/places/314921",
+          "pleiades_title": "Carthago",
+          "distinct_name_forms": 5,
+          "estimates": [
+            {
+              "year": -430,
+              "population_estimate": 50000,
+              "status": "estimate",
+              "reference_page": "461"
+            },
+            {
+              "year": -200,
+              "population_estimate": 150000,
+              "status": "estimate",
+              "reference_page": "462"
+            },
+            {
+              "year": 100,
+              "population_estimate": 100000,
+              "status": "estimate",
+              "reference_page": "463"
+            },
+            {
+              "year": 500,
+              "population_estimate": 100000,
+              "status": "estimate",
+              "reference_page": "465"
+            },
+            {
+              "year": 1300,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            }
+          ]
+        },
+        {
+          "city": "Athens",
+          "pleiades_id": "579885",
+          "pleiades_url": "https://pleiades.stoa.org/places/579885",
+          "pleiades_title": "Athenae",
+          "distinct_name_forms": 9,
+          "estimates": [
+            {
+              "year": -430,
+              "population_estimate": 155000,
+              "status": "estimate",
+              "reference_page": "461"
+            },
+            {
+              "year": -200,
+              "population_estimate": 75000,
+              "status": "estimate",
+              "reference_page": "462"
+            },
+            {
+              "year": 100,
+              "population_estimate": 75000,
+              "status": "estimate",
+              "reference_page": "463"
+            },
+            {
+              "year": 500,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            },
+            {
+              "year": 1300,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            }
+          ]
+        },
+        {
+          "city": "Constantinople",
+          "pleiades_id": "520998",
+          "pleiades_url": "https://pleiades.stoa.org/places/520998",
+          "pleiades_title": "Constantinopolis",
+          "distinct_name_forms": 14,
+          "estimates": [
+            {
+              "year": -430,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            },
+            {
+              "year": -200,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            },
+            {
+              "year": 100,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            },
+            {
+              "year": 500,
+              "population_estimate": 400000,
+              "status": "estimate",
+              "reference_page": "465"
+            },
+            {
+              "year": 1300,
+              "population_estimate": 100000,
+              "status": "estimate",
+              "reference_page": "474"
+            }
+          ]
+        },
+        {
+          "city": "Antioch",
+          "pleiades_id": "658381",
+          "pleiades_url": "https://pleiades.stoa.org/places/658381",
+          "pleiades_title": "Antiochia/Theoupolis",
+          "distinct_name_forms": 17,
+          "estimates": [
+            {
+              "year": -430,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            },
+            {
+              "year": -200,
+              "population_estimate": 120000,
+              "status": "estimate",
+              "reference_page": "462"
+            },
+            {
+              "year": 100,
+              "population_estimate": 150000,
+              "status": "estimate",
+              "reference_page": "463"
+            },
+            {
+              "year": 500,
+              "population_estimate": 150000,
+              "status": "estimate",
+              "reference_page": "465"
+            },
+            {
+              "year": 1300,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            }
+          ]
+        },
+        {
+          "city": "Babylon",
+          "pleiades_id": "893951",
+          "pleiades_url": "https://pleiades.stoa.org/places/893951",
+          "pleiades_title": "Babylon",
+          "distinct_name_forms": 11,
+          "estimates": [
+            {
+              "year": -430,
+              "population_estimate": 200000,
+              "status": "estimate",
+              "reference_page": "461"
+            },
+            {
+              "year": -200,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            },
+            {
+              "year": 100,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            },
+            {
+              "year": 500,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            },
+            {
+              "year": 1300,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            }
+          ]
+        },
+        {
+          "city": "Damascus",
+          "pleiades_id": "678106",
+          "pleiades_url": "https://pleiades.stoa.org/places/678106",
+          "pleiades_title": "Damascus",
+          "distinct_name_forms": 24,
+          "estimates": [
+            {
+              "year": -430,
+              "population_estimate": 30000,
+              "status": "estimate",
+              "reference_page": "461"
+            },
+            {
+              "year": -200,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            },
+            {
+              "year": 100,
+              "population_estimate": null,
+              "status": "missing",
+              "reference_page": null
+            },
+            {
+              "year": 500,
+              "population_estimate": 50000,
+              "status": "estimate",
+              "reference_page": "465"
+            },
+            {
+              "year": 1300,
+              "population_estimate": 64000,
+              "status": "estimate",
+              "reference_page": "474"
+            }
+          ]
+        }
+      ],
+      "note": "Contextual historical urban estimates, not population censuses or evidence of a military result. Name counts describe catalog entries, not historical city prominence. No missing values filled."
+    },
+    "limitations": [
+      "Political entity correspondences are manually selected and not independent historical verification.",
+      "Cliopatria and Historical Basemaps may share map ancestry. Boundaries and sovereignty definitions are approximate.",
+      "Both mapped areas use the same spherical method (baseline rounded to 1000 km², gross features), separate source-reported area retained.",
+      "Taagepera historical estimates and mapped areas can disagree, not a measurement of accuracy. No nearest-year matching or interpolating.",
+      "Polaris coverage audit includes missing and out-of-period data; original coded values are not published.",
+      "Urban estimates are selected contextual observations; missingness is preserved and Pleiades identifiers are not battle coordinates."
+    ]
   }
 }

@@ -92,7 +92,7 @@ A clean two-commander comparison with one shared scale, two selectors, clear cou
 
 ## 5. Sources and methodology (progressive disclosure)
 
-Keep details accessible but visually secondary. Use short expandable sections for matching rules and thresholds (0.70/0.80/0.90 candidate audit with actual JSON values), source inventory, caveats, political geography methodology and GitHub links. Source dependence, approximate borders, unresolved matches, 1200 exclusion and planned Cliopatria validation should remain visible. The candidate slider changes only candidate counts; it never changes the 85 strictly linked assignment count.
+Keep details accessible but visually secondary. Use short expandable sections for matching rules and thresholds (0.70/0.80/0.90 candidate audit with actual JSON values), source inventory, caveats, political geography methodology and GitHub links. Source dependence, approximate borders, unresolved matches, 1200 exclusion and Cliopatria comparison in research_v2 (not independent validation) should remain visible. The candidate slider changes only candidate counts; it never changes the 85 strictly linked assignment count.
 
 Add link to repository and case studies. State the AI-assisted nature of the project. Do not claim the dashboard or raw data went through independent historical validation.
 

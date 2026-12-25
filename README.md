@@ -2,7 +2,7 @@
 
 **An exploratory study of historical military outcomes, political geography and data reliability.**
 
-[Deutsch: Projekt einfach erklärt](docs/README-DE.md) · [Methodology](docs/methodology.md) · [Source inventory & downloads](docs/source-intake.md) · [Territorial case studies](docs/territorial-analysis.md) · [Dashboard data](results/dashboard-data.json) · [Atlas map data](results/atlas-map.json)
+[Deutsch: Projekt einfach erklärt](docs/README-DE.md) · [Methodology](docs/methodology.md) · [Used sources](docs/source-intake.md) · [Research v2](docs/research-v2.md) · [Territorial case studies](docs/territorial-analysis.md) · [Dashboard data](results/dashboard-data.json) · [Atlas map data](results/atlas-map.json)
 
 | Scope | Data quality | Spatial analysis |
 | :--- | :--- | :--- |
@@ -11,9 +11,22 @@
 
 ## 1. What was built
 
-A reproducible Python data pipeline that compares recorded outcomes for ten ancient and medieval commanders, audits how well two public event catalogs agree, and analyzes historical political boundaries. The repository includes downloadable-source manifests, tests, case studies and a frontend-ready JSON export for an interactive research report.
+A reproducible Python data pipeline that compares recorded outcomes for ten ancient and medieval commanders, audits how well two public event catalogs agree, and analyzes historical political boundaries. The repository includes downloadable-source manifests, tests, case studies, cross-source territorial and context analyses and a frontend-ready JSON export for an interactive research report.
 
-**Status:** analysis, dashboard export and atlas map export complete for this prototype; interactive dashboard not yet deployed. Independent territory validation and manual candidate review remain open.
+**Status:** original analyses reproduced on full raw files and research v2 completed. Dashboard and atlas data exports are ready; the public Lovable frontend has not been verified. Independent historical validation and manual candidate review remain open.
+
+## Research v2 — new findings
+
+| Evidence analysis | Result |
+|---|---|
+| Cross-map comparison | 22/30 original polity–year pairs matched; median absolute area disagreement 23.06% relative to Cliopatria |
+| Published estimates | 19 selected exact-year comparisons with Taagepera; median absolute difference 18.16% relative to published estimates |
+| Context data reliability | 16/18 reviewed Polaris contexts; 60/177 nonempty coding rows inside polity dates; 110 undated/partial and 7 outside |
+| Urban context | 8 Pleiades-linked cities, 24/40 historical population observations from Chandler |
+
+[Full data preparation and methods](docs/research-v2.md) · [Research v2 JSON](results/research-v2.json) · [Lovable integration brief](docs/lovable-research-v2.md)
+
+These are descriptive comparisons, not error measurements against historical ground truth.
 
 ## 2. Why it was built
 
@@ -36,19 +49,25 @@ flowchart TD
     F --> G
     G --> H[Dashboard and atlas data exports]
     G --> I[Case studies and methodology]
-    H -.-> J[Planned Lovable research dashboard]
+    K[Cliopatria, Taagepera, Polaris, Pleiades, Chandler] --> L[Python: source crosswalk and coverage audit]
+    L --> H
+    H -.-> J[Lovable research dashboard handoff]
 ```
 
-**Stack:** Python 3.10+ · CSV · GeoJSON · JSON · standard-library unit tests · Git/GitHub · Lovable (planned presentation).
+**Stack:** Python 3.10+ · pandas · xlrd · openpyxl · CSV · XLS/XLSX · GeoJSON · JSON · unit tests · Git/GitHub · Lovable (planned presentation).
 
 | Source | Use |
 | --- | --- |
 | [Historical Generals](https://github.com/connor122721/historic-generals-wikiscraping) | Commander-event outcomes and published aggregate counts |
 | [Every Battle in History](https://github.com/Tristan-Hotham/every-battle) | Second catalog for normalized label/year linkage; correlated with Wikipedia |
 | [Historical basemaps](https://github.com/aourednik/historical-basemaps) | Approximate historical political boundaries |
+| [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) | Cross-source mapped area comparison |
+| [Taagepera and Chandler workbooks (UCR)](https://irows.ucr.edu/papers/irows22/irows22.htm) | Historical published estimates of area and urban population |
+| [Seshat Polaris-2026](https://seshatdatabank.info/data) | Societal context coverage and temporal-quality audit |
+| [Pleiades](https://pleiades.stoa.org/downloads) | Reviewed settlement IDs and historical-name coverage |
 | [Historical references](docs/territorial-analysis.md) | Oxford, Metropolitan Museum of Art, Cambridge and Columbia University context |
 
-Source versions, Git blob hashes, attribution and licenses: [CSV sources](sources.json) · [map sources](geo_sources.json) · [atlas sources](atlas_sources.json).
+Source versions, hashes and attribution: [CSV sources](sources.json) · [map sources](geo_sources.json) · [atlas sources](atlas_sources.json) · [extended sources](extended_sources.json). Only actual analysis and context sources are listed.
 
 ### Reproduce the analysis
 
@@ -58,12 +77,14 @@ cd conquest
 python analysis.py --download
 python candidate_audit.py
 python territory_analysis.py --download
-python export_dashboard_data.py
 python atlas_export.py
+python -m pip install -r requirements-research.txt
+python extended_analysis.py --download
+python export_dashboard_data.py
 python -m unittest discover -s tests -v
 ```
 
-No paid API or third-party Python package is required. The scripts check pinned source file hashes before reading raw data. Source files are downloaded on demand rather than copied into this repository.
+No paid API is required. The v1 analysis uses the standard library; the v2 workbook readers use pinned pandas, xlrd and openpyxl. A changed download fails the hash check; use the local original archive via `python extended_analysis.py --source-dir /path/to/CONQUEST-Sources/Datasets`. Source files are not copied into this repository.
 
 ## 4. What broke and how it was addressed
 
@@ -71,7 +92,7 @@ No paid API or third-party Python package is required. The scripts check pinned 
 | --- | --- |
 | The two source catalogs handle years before the common era differently | Convert the primary source's negative BCE years to the catalog's astronomical year convention. |
 | Many source labels do not match exactly | Keep strict results separate; generate possible same-year review candidates and test three similarity thresholds. No unverified match is promoted. |
-| A large Cliopatria archive could not be retrieved through the available GitHub connector | Use pinned Historical basemaps snapshots for the prototype; independent Cliopatria validation is still pending. |
+| A large Cliopatria archive could not be retrieved through the available GitHub connector | Used pinned Historical basemaps snapshots for the prototype; the archive was later acquired and compared in research v2. Independent historical validation remains open. |
 | Three Mongol successor-state geometries are identical across two map snapshots | Detect repeated geometry by hashing coordinates, rather than describing the repeated records as proof of historical stability. |
 | Sources can share events or overlapping boundaries | Count commander–event assignments separately from unique source events; report gross mapped areas, not unvalidated territory unions. |
 
@@ -86,7 +107,7 @@ No paid API or third-party Python package is required. The scripts check pinned 
 | Political geography | 30 selected label/snapshot pairs; all have approximate boundaries |
 | Geometry reuse | 3 of 4 Mongol successor-state geometries exactly identical across 1279/1300 source snapshots |
 | Atlas export | 13 source-map snapshots, 7 historical contexts, 78 region-linked events (out of 83 strict distinct links) |
-| Software checks | 19 automated tests passed locally |
+| Software checks | 25 automated tests passed locally (19 original + 6 new) |
 
 These findings describe the input data and matching process—not a complete historical record, causal relationship, verified ranking of military ability, or proof that unmatched events did not occur.
 
@@ -100,8 +121,8 @@ These findings describe the input data and matching process—not a complete his
 
 ### Next steps
 
-1. Acquire and inspect the additional sources using the [source intake plan](docs/source-intake.md); review possible catalog links and compare territory estimates against Cliopatria and Taagepera where comparable.
-2. Build and verify the atlas-first interactive dashboard using the aggregate and map exports; browser runtime retrieval still needs to be tested.
+1. Independently review possible catalog links, source ancestry and map outliers (cross-source comparison complete; not independent validation).
+2. Update the existing Lovable dashboard using the [research-v2 brief](docs/lovable-research-v2.md); verify live data loading and charts.
 3. Publish the live demo and update this README with screenshots.
 
-**Transparency:** AI assistance was used for the code, analysis and documentation. Full source CSVs and map snapshots were read through GitHub; local Python checks used relevant source projections, and full network-based reproduction with the pinned raw URLs remains to be tested. The collected test results are local, not a claim of CI status.
+**Transparency:** AI assistance was used for the code, analysis and documentation. All original CSV and map snapshots and the new archived input files were read locally in full and hash-checked. Full data analyses were run and local tests passed. No CI or independent historical validation is claimed. The new analysis and documentation were prepared with AI assistance.
